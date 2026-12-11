@@ -1,0 +1,27 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Doors OS
+Label: Doors OS
+Suite: stonking
+Codename: stonking
+Version: 26.10
+Date: Fri, 11 Dec 2026 23:47:37 +0000
+Architectures: amd64 all
+Components: main
+Description: Doors OS base Ubuntu 26.10: pacotes próprios
+MD5Sum:
+ 848abe83f49ade1b1aa9948a0dfa13b7             8812 main/binary-amd64/Packages
+ 439c1498b8582d478d425fcf3128b647             3503 main/binary-amd64/Packages.gz
+ 5528fa736b352bd80ce78ec79841587e               87 main/binary-amd64/Release
+SHA256:
+ be7de989b49837a9c2c0613d69a0c67515c85c5bbd74951967e9f00d4d02ff99             8812 main/binary-amd64/Packages
+ 770a7fb18407b866f822a495e146593ce1e5f551a12b57f898d4a08d170488f2             3503 main/binary-amd64/Packages.gz
+ ffd6ad6dc2a72d3fea57a48c46609d16ff1f8e8e8578582c7fd480dc12ffa973               87 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQXcY8eE5A3LMbzv9nbjLHEshQDJAUCaxyLmQAKCRDbjLHEshQD
+JGRAAQCj6FMCdu2NcDM0s8kyEXrZJV6wO9p65bHYM2MPzmih6wEA7Ay76/O01eYz
+bQ8OfH8MCGqN7kFWtjgSkVORZjdQtgY=
+=soAH
+-----END PGP SIGNATURE-----
