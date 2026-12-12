@@ -34,6 +34,23 @@ Priority: optional
 Description: Doors Digitação: curso de digitação em português
  Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
 
+Package: doors-digitacao
+Version: 0.4.0~dev3
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 14984
+Depends: python3, python3-pyqt6, python3-pyqt6.qtmultimedia, fonts-noto-core, fonts-noto-mono
+Recommends: breeze-icon-theme, pipewire-bin | pulseaudio-utils | alsa-utils
+Filename: pool/comum/d/doors-digitacao/doors-digitacao_0.4.0~dev3_all.deb
+Size: 14575328
+MD5sum: 3b79f82ef83751a1d3a4c1e349163648
+SHA1: ae69d89201eb06f1fb205397e58ff49bef039519
+SHA256: 1a11260d6c5e67ab3674d2955b5cb642db298c3b19754a8b7f42a7b8cb10966b
+Section: education
+Priority: optional
+Description: Doors Digitação: curso de digitação em português
+ Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
+
 Package: doors-etiqueta
 Version: 2026.12.11
 Architecture: all
