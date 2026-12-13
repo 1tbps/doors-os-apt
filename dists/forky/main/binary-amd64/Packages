@@ -212,6 +212,24 @@ Description: papéis de parede do Doors OS
  o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
  este pacote, e aparecem sozinhos em Configurações > Papel de parede.
 
+Package: doors-papeis-de-parede
+Version: 2026.12.13
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 15768
+Filename: pool/comum/d/doors-papeis-de-parede/doors-papeis-de-parede_2026.12.13_all.deb
+Size: 15824272
+MD5sum: daf4644c789308e705465f364e9a9e8f
+SHA1: 822ebcfa621a4ef895848075649a0dcc99eb571b
+SHA256: a79863b7f29fcaa44b2e98158e66a4070fdaaa7ef0859074f4aadad7ee93a564
+Section: graphics
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: papéis de parede do Doors OS
+ Os papéis de parede do Doors OS (Colina ensolarada, Aurora, Oceano...) para
+ o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
+ este pacote, e aparecem sozinhos em Configurações > Papel de parede.
+
 Package: doors-plymouth
 Version: 2026.12.11
 Architecture: all
