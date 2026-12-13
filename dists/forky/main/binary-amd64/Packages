@@ -51,6 +51,23 @@ Priority: optional
 Description: Doors Digitação: curso de digitação em português
  Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
 
+Package: doors-digitacao
+Version: 0.4.0~dev4
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 14988
+Depends: python3, python3-pyqt6, python3-pyqt6.qtmultimedia, fonts-noto-core, fonts-noto-mono
+Recommends: breeze-icon-theme, pipewire-bin | pulseaudio-utils | alsa-utils
+Filename: pool/comum/d/doors-digitacao/doors-digitacao_0.4.0~dev4_all.deb
+Size: 14575520
+MD5sum: dd54b50c320fe24f5e9c3c72f7913414
+SHA1: c3db412027b767c35a09e1b4571bc889588e622c
+SHA256: dbaa33530954cc2442a2f5f7df70e50f1562f8eb651f4918d91d2ef45c6949d8
+Section: education
+Priority: optional
+Description: Doors Digitação: curso de digitação em português
+ Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
+
 Package: doors-etiqueta
 Version: 2026.12.11
 Architecture: all
@@ -72,6 +89,26 @@ Description: etiqueta do computador no papel de parede (Doors OS)
  série...), como o BGInfo do Windows. Traz o widget do KDE Plasma, o
  doors-info-maquina (usado também pelo conky em outros ambientes) e o
  "Patrimônio do computador" para gravar o número de patrimônio.
+
+Package: doors-grub-tema
+Version: 2026.12.13
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 816
+Depends: grub-common
+Filename: pool/comum/d/doors-grub-tema/doors-grub-tema_2026.12.13_all.deb
+Size: 476316
+MD5sum: 3d0199a1068c8603ac5976062781d6d5
+SHA1: d514aaf50c529bb0e9d7775e61292918f89bf3d5
+SHA256: 49439658d8b4361c4011fc6beb018bb8f8fe89a7b1d5faa76c897443ef2e8a9c
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tema do menu do GRUB do Doors OS
+ O menu de boot com o fundo Túnel subterrâneo antigo, o logo do Doors OS, as
+ entradas num painel escuro com a seleção em âmbar e os textos em português.
+ Cada sistema do dual boot aparece com o seu ícone (Windows, outras
+ distribuições). As distribuições do Doors apontam o GRUB_THEME para ele.
 
 Package: doors-icones-extras
 Version: 2026.12.11
