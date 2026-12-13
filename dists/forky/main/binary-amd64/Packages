@@ -309,3 +309,23 @@ Description: identificação do Doors OS (nome e versão do sistema)
  do Debian não devolvem o nome "Debian" às Configurações, ao fastfetch, ao
  lsb_release e ao login em modo texto.
 
+Package: doors-release
+Version: 14~dev2
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 52
+Depends: base-files
+Filename: pool/forky/d/doors-release/doors-release_14~dev2_all.deb
+Size: 2200
+MD5sum: 3fb763ee52ae8aaa308760acf9034710
+SHA1: 68bcad894ada43584293fadb3b0821996d718b4b
+SHA256: 231e289c473a80f7d4d0de0f8a374a4109614cfad29c4904100933ac0e130472
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/doors-os-debian
+Description: identificação do Doors OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Debian pelos do
+ Doors OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Debian não devolvem o nome "Debian" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
