@@ -1,0 +1,301 @@
+Package: doors-corporativo
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 96
+Depends: kdialog, pkexec, dbus-bin, network-manager, winbind, libnss-winbind, libpam-winbind, samba-common-bin, samba, bind9-host, krb5-user, acl, cifs-utils, smbclient, keyutils, systemd-timesyncd
+Recommends: network-manager-sstp, sstp-client
+Filename: pool/comum/d/doors-corporativo/doors-corporativo_2026.12.11_all.deb
+Size: 13352
+MD5sum: 6f2edb3b854135d4949c8227ffc64ff3
+SHA1: d37fa802957b1a8f4dff9ecce254d4a4ee5ac24d
+SHA256: 0875fd15d195b69fd42fab500c230002a1b72ce4ecf22bd2e0736bed58520f7e
+Section: admin
+Priority: optional
+Description: Doors OS: ferramentas para rede de empresa (Active Directory)
+ "Entrar no domínio" (winbind, com DNS ajustado sozinho na conexão) e "Pasta do
+ scanner" (a impressora grava as digitalizações neste computador). O login pelo
+ domínio e o servidor Samba ficam desligados até as ferramentas serem usadas.
+
+Package: doors-digitacao
+Version: 0.4.0~dev2
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 14972
+Depends: python3, python3-pyqt6, python3-pyqt6.qtmultimedia, fonts-noto-core, fonts-noto-mono
+Recommends: breeze-icon-theme, pipewire-bin | pulseaudio-utils | alsa-utils
+Filename: pool/comum/d/doors-digitacao/doors-digitacao_0.4.0~dev2_all.deb
+Size: 14573624
+MD5sum: e84e18f1f169442815298f92c1ae6b04
+SHA1: 2f2b2d957488d0fea7f19e8dc888ea61516f1c4b
+SHA256: 389959a7418b2282f4743ecce811d3ac77fc5831f51b6e893ce1b83988450f9f
+Section: education
+Priority: optional
+Description: Doors Digitação: curso de digitação em português
+ Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
+
+Package: doors-digitacao
+Version: 0.4.0~dev3
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 14984
+Depends: python3, python3-pyqt6, python3-pyqt6.qtmultimedia, fonts-noto-core, fonts-noto-mono
+Recommends: breeze-icon-theme, pipewire-bin | pulseaudio-utils | alsa-utils
+Filename: pool/comum/d/doors-digitacao/doors-digitacao_0.4.0~dev3_all.deb
+Size: 14575328
+MD5sum: 3b79f82ef83751a1d3a4c1e349163648
+SHA1: ae69d89201eb06f1fb205397e58ff49bef039519
+SHA256: 1a11260d6c5e67ab3674d2955b5cb642db298c3b19754a8b7f42a7b8cb10966b
+Section: education
+Priority: optional
+Description: Doors Digitação: curso de digitação em português
+ Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
+
+Package: doors-digitacao
+Version: 0.4.0~dev4
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 14988
+Depends: python3, python3-pyqt6, python3-pyqt6.qtmultimedia, fonts-noto-core, fonts-noto-mono
+Recommends: breeze-icon-theme, pipewire-bin | pulseaudio-utils | alsa-utils
+Filename: pool/comum/d/doors-digitacao/doors-digitacao_0.4.0~dev4_all.deb
+Size: 14575520
+MD5sum: dd54b50c320fe24f5e9c3c72f7913414
+SHA1: c3db412027b767c35a09e1b4571bc889588e622c
+SHA256: dbaa33530954cc2442a2f5f7df70e50f1562f8eb651f4918d91d2ef45c6949d8
+Section: education
+Priority: optional
+Description: Doors Digitação: curso de digitação em português
+ Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
+
+Package: doors-etiqueta
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 128
+Depends: iproute2
+Recommends: kdialog, pkexec, network-manager
+Filename: pool/comum/d/doors-etiqueta/doors-etiqueta_2026.12.11_all.deb
+Size: 8764
+MD5sum: fb35f2476d10521000cd17dcc7aa20c3
+SHA1: 526db5d78d272880d0ee557c61bd58950d3d441e
+SHA256: f65d96dce942612d170075cc2a7b941322ad350f2dbf66a7b397d2d20a0ea3c9
+Section: admin
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: etiqueta do computador no papel de parede (Doors OS)
+ Mostra no canto da área de trabalho o nome do computador e o que estiver em
+ /etc/doors/info-maquina.conf (Patrimônio, IP, domínio, usuário, número de
+ série...), como o BGInfo do Windows. Traz o widget do KDE Plasma, o
+ doors-info-maquina (usado também pelo conky em outros ambientes) e o
+ "Patrimônio do computador" para gravar o número de patrimônio.
+
+Package: doors-grub-tema
+Version: 2026.12.13
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 816
+Depends: grub-common
+Filename: pool/comum/d/doors-grub-tema/doors-grub-tema_2026.12.13_all.deb
+Size: 476316
+MD5sum: 3d0199a1068c8603ac5976062781d6d5
+SHA1: d514aaf50c529bb0e9d7775e61292918f89bf3d5
+SHA256: 49439658d8b4361c4011fc6beb018bb8f8fe89a7b1d5faa76c897443ef2e8a9c
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tema do menu do GRUB do Doors OS
+ O menu de boot com o fundo Túnel subterrâneo antigo, o logo do Doors OS, as
+ entradas num painel escuro com a seleção em âmbar e os textos em português.
+ Cada sistema do dual boot aparece com o seu ícone (Windows, outras
+ distribuições). As distribuições do Doors apontam o GRUB_THEME para ele.
+
+Package: doors-icones-extras
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 132640
+Depends: breeze-icon-theme
+Filename: pool/comum/d/doors-icones-extras/doors-icones-extras_2026.12.11_all.deb
+Size: 6256460
+MD5sum: e3414fef69ad94562a55af022e27bec6
+SHA1: daad927175e841ba9f129d4a4750fea2eab152ec
+SHA256: 0aa131eace0c78745f189fafb582d62c8c0250afdd01af9e9152ca9b6a98152c
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: temas de ícones extras do Doors OS (Kora e Colloid)
+ Temas de ícones feitos para o KDE que não estão nos repositórios das distribuições,
+ empacotados a partir do código original em versão fixa: Kora, Kora Grey e Colloid
+ (bikass/kora e vinceliuice/Colloid-icon-theme, GPL-3.0).
+ Aparecem em Configurações do sistema > Ícones.
+
+Package: doors-kde-tema
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 3076
+Depends: plasma-desktop, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: doors-kwin-cantos, doors-kwin-botoes
+Filename: pool/comum/d/doors-kde-tema/doors-kde-tema_2026.12.11_all.deb
+Size: 2664712
+MD5sum: 91522c03b8d52551094f38d772afe94c
+SHA1: f4d839c1ed67e408e589488d25085639e854e2b4
+SHA256: 1609b934be352a1a5e0adea932804d452fb8d764f780ed2dac730055017f1fc4
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no KDE Plasma
+ Temas globais Doors Claro e Doors Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Doors (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas).
+
+Package: doors-kde-tema
+Version: 2026.12.12
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 3080
+Depends: plasma-desktop, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: doors-kwin-cantos, doors-kwin-botoes
+Filename: pool/comum/d/doors-kde-tema/doors-kde-tema_2026.12.12_all.deb
+Size: 2665568
+MD5sum: 5017fb26cd172a500ea6531f260f35b5
+SHA1: 494dc1bf15f893ef1546b1b41095ba2f626a8cb9
+SHA256: 0e1ad88b37726622e7dd1228dbd658d90a104145f390585ee987480fbc521150
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no KDE Plasma
+ Temas globais Doors Claro e Doors Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Doors (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas).
+
+Package: doors-oh-my-bash
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 6896
+Depends: bash
+Recommends: git, bash-completion
+Filename: pool/comum/d/doors-oh-my-bash/doors-oh-my-bash_2026.12.11_all.deb
+Size: 4145292
+MD5sum: 75bb28a80a7f073f1bf1df1ef754a6e0
+SHA1: fe90cf0b16a6cb35f41b91001f028a9813524058
+SHA256: 7ae5c1632b0cc2ed9124745c7b7c66c67d82346cec991b2f88febf2818ff3e12
+Section: shells
+Priority: optional
+Homepage: https://github.com/ohmybash/oh-my-bash
+Description: Oh My Bash no terminal dos novos usuários (Doors OS)
+ Oh My Bash (licença MIT) instalado para todo o sistema em /usr/share/oh-my-bash,
+ numa versão fixa. O /etc/skel/.bashrc do Doors liga o Oh My Bash (tema "font"),
+ então todo usuário novo já entra com ele, inclusive os usuários do domínio.
+
+Package: doors-papeis-de-parede
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 17164
+Filename: pool/comum/d/doors-papeis-de-parede/doors-papeis-de-parede_2026.12.11_all.deb
+Size: 17235332
+MD5sum: f7a40a258bcf1082fb614199d7e331d4
+SHA1: e6824e7c65326149cc4147e834ce93721e8f34d7
+SHA256: 4e3db98ad2144129787172d010bb7cb430c56a92bfc2cbd673615e75089022c5
+Section: graphics
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: papéis de parede do Doors OS
+ Os papéis de parede do Doors OS (Colina ensolarada, Aurora, Oceano...) para
+ o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
+ este pacote, e aparecem sozinhos em Configurações > Papel de parede.
+
+Package: doors-papeis-de-parede
+Version: 2026.12.13
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 15768
+Filename: pool/comum/d/doors-papeis-de-parede/doors-papeis-de-parede_2026.12.13_all.deb
+Size: 15824272
+MD5sum: daf4644c789308e705465f364e9a9e8f
+SHA1: 822ebcfa621a4ef895848075649a0dcc99eb571b
+SHA256: a79863b7f29fcaa44b2e98158e66a4070fdaaa7ef0859074f4aadad7ee93a564
+Section: graphics
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: papéis de parede do Doors OS
+ Os papéis de parede do Doors OS (Colina ensolarada, Aurora, Oceano...) para
+ o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
+ este pacote, e aparecem sozinhos em Configurações > Papel de parede.
+
+Package: doors-plymouth
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 2416
+Depends: plymouth, plymouth-label
+Filename: pool/comum/d/doors-plymouth/doors-plymouth_2026.12.11_all.deb
+Size: 2436004
+MD5sum: a377ba5f2998759ea40f8577baa143da
+SHA1: 4882859f99ec8eb0a17c136fed3f2f03bcfc9ce2
+SHA256: bcd3a4944d03d84e6f586dab8dfed858d79dd00646f7bb45c4653cd659dbf9fb
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tela de inicialização do Doors OS (Plymouth)
+ A porta encantada com o logo do Doors OS e pontos animados enquanto o sistema
+ liga; pede a senha do disco quando ele é criptografado. Aparece em
+ Configurações do sistema > Tela de inicialização.
+
+Package: distinst
+Version: 0.3.2~1795462566~26.04~19fa0d4+doors1
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 4163
+Depends: libdistinst (= 0.3.2~1795462566~26.04~19fa0d4+doors1), libc6 (>= 2.39), libdbus-1-3 (>= 1.10), libgcc-s1 (>= 4.2), libparted-fs-resize0t64 (>= 3.1), libparted2t64 (>= 3.1)
+Filename: pool/pop-resolute/d/distinst/distinst_0.3.2~1795462566~26.04~19fa0d4+doors1_amd64.deb
+Size: 1309218
+MD5sum: 3d421024cda8e234b991e09712a0af2f
+SHA1: ea7cdd274654e7a0bfc4b655ff8b8a8f6d29f239
+SHA256: 521749503d392a77b878cd8f689f9e491e13c297edbf58ce4f34847266c3f924
+Section: admin
+Priority: optional
+Homepage: https://github.com/pop-os/distinst
+Description: Distribution Installer CLI
+
+Package: libdistinst
+Source: distinst
+Version: 0.3.2~1795462566~26.04~19fa0d4+doors1
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 4511
+Depends: apt, btrfs-progs, coreutils, cryptsetup, dmsetup, dosfstools, e2fsprogs, f2fs-tools, fatresize, gettext, grub2-common, iso-codes, kpartx, libparted-fs-resize0t64 (>= 3.1), locales, lvm2, mount, ntfs-3g, parted, rsync, squashfs-tools, systemd-container, util-linux, xfsprogs, libc6 (>= 2.39), libdbus-1-3 (>= 1.10), libgcc-s1 (>= 4.2), libparted2t64 (>= 3.1)
+Filename: pool/pop-resolute/l/libdistinst/libdistinst_0.3.2~1795462566~26.04~19fa0d4+doors1_amd64.deb
+Size: 1370400
+MD5sum: aed1aa418dcb26a750def2941f8d4855
+SHA1: 6a5c0852108b3d8559c789f85e3ebaed1c085dec
+SHA256: 1aadba8617ef1274c3d07729b434b0abd85908e739a4d2046a23546813df11c1
+Section: admin
+Priority: optional
+Homepage: https://github.com/pop-os/distinst
+Description: Distribution Installer Library
+
+Package: libdistinst-dev
+Source: distinst
+Version: 0.3.2~1795462566~26.04~19fa0d4+doors1
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 40
+Depends: libdistinst (= 0.3.2~1795462566~26.04~19fa0d4+doors1)
+Filename: pool/pop-resolute/l/libdistinst-dev/libdistinst-dev_0.3.2~1795462566~26.04~19fa0d4+doors1_amd64.deb
+Size: 6118
+MD5sum: 78f6de4bd0b720f16ba90455f3e00133
+SHA1: 2cf181ebc6368b7ae889a9c725d7fc2e17bc7578
+SHA256: 1f96e0549230340099aa725430b0bc7058caf67d00ac6c048ea6d18c8488282f
+Section: admin
+Priority: optional
+Homepage: https://github.com/pop-os/distinst
+Description: Distribution Installer Development Files
+

@@ -1,0 +1,17 @@
+Origin: Doors OS
+Label: Doors OS
+Suite: pop-resolute
+Codename: pop-resolute
+Version: 26.04
+Date: Mon, 14 Dec 2026 02:49:58 +0000
+Architectures: amd64 all
+Components: main
+Description: Doors OS base Pop!_OS 26.04 (COSMIC): pacotes próprios
+MD5Sum:
+ 1e53bee88d0e27c9924e37a68d2f278e            13494 main/binary-amd64/Packages
+ 5f1a638eec22aaf96359f099a80c6de5             4396 main/binary-amd64/Packages.gz
+ 61652e3e8fc7ba7fa866d6e53230b57e               91 main/binary-amd64/Release
+SHA256:
+ b315124555cbdd7286284062e198378850a62df84816da44ee649f84413a6837            13494 main/binary-amd64/Packages
+ c344cc24ef2b84a25bc2191f8d974f68b51498a30a9aeb98b49fa19ba104c065             4396 main/binary-amd64/Packages.gz
+ fed8f31e9593ecb0d44f338b90564103334b5a1d05a62cedc970d6b304b6aa00               91 main/binary-amd64/Release
