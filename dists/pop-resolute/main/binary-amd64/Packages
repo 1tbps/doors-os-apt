@@ -265,6 +265,26 @@ Priority: optional
 Homepage: https://github.com/pop-os/distinst
 Description: Distribution Installer CLI
 
+Package: doors-release
+Version: 26.04~dev1
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 116
+Depends: base-files, gpg
+Filename: pool/pop-resolute/d/doors-release/doors-release_26.04~dev1_all.deb
+Size: 16328
+MD5sum: 16ce31133b2e6ce4cb59b86efcef4292
+SHA1: 309d75fc15171d9272e25fca5286510f7bd25c73
+SHA256: 308b5c36112e208f2b2ecfafb1e573309148d0700aa69c6101d375634393d934
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/doors-os-pop
+Description: identificação do Doors OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Ubuntu pelos do
+ Doors OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
 Package: libdistinst
 Source: distinst
 Version: 0.3.2~1795462566~26.04~19fa0d4+doors1
