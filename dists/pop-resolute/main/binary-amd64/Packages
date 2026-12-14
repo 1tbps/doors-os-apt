@@ -265,6 +265,22 @@ Priority: optional
 Homepage: https://github.com/pop-os/distinst
 Description: Distribution Installer CLI
 
+Package: distinst
+Version: 0.3.2~1795462566~26.04~19fa0d4+doors2
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 4163
+Depends: libdistinst (= 0.3.2~1795462566~26.04~19fa0d4+doors2), libc6 (>= 2.39), libdbus-1-3 (>= 1.10), libgcc-s1 (>= 4.2), libparted-fs-resize0t64 (>= 3.1), libparted2t64 (>= 3.1)
+Filename: pool/pop-resolute/d/distinst/distinst_0.3.2~1795462566~26.04~19fa0d4+doors2_amd64.deb
+Size: 1309186
+MD5sum: b41ce2f454735411610888020a0ef75f
+SHA1: 2f34a41aeba09d1991b26aa1e9aae1046251b631
+SHA256: 33c6819d542e096864f780de05249bfd792ed67d6c64d2b5539d733e846b73ac
+Section: admin
+Priority: optional
+Homepage: https://github.com/pop-os/distinst
+Description: Distribution Installer CLI
+
 Package: doors-release
 Version: 26.04~dev1
 Architecture: all
@@ -322,6 +338,23 @@ Priority: optional
 Homepage: https://github.com/pop-os/distinst
 Description: Distribution Installer Library
 
+Package: libdistinst
+Source: distinst
+Version: 0.3.2~1795462566~26.04~19fa0d4+doors2
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 4511
+Depends: apt, btrfs-progs, coreutils, cryptsetup, dmsetup, dosfstools, e2fsprogs, f2fs-tools, fatresize, gettext, grub2-common, iso-codes, kpartx, libparted-fs-resize0t64 (>= 3.1), locales, lvm2, mount, ntfs-3g, parted, rsync, squashfs-tools, systemd-container, util-linux, xfsprogs, libc6 (>= 2.39), libdbus-1-3 (>= 1.10), libgcc-s1 (>= 4.2), libparted2t64 (>= 3.1)
+Filename: pool/pop-resolute/l/libdistinst/libdistinst_0.3.2~1795462566~26.04~19fa0d4+doors2_amd64.deb
+Size: 1364364
+MD5sum: 973b905aad76fd4f25867fa4c697c707
+SHA1: 10edb14010a4c3b34aac46c5d465e273f1087d38
+SHA256: f77a78f7dc1971aba148df7d4c4c71b9e35239376a916ea8c25d74fc020e4b4d
+Section: admin
+Priority: optional
+Homepage: https://github.com/pop-os/distinst
+Description: Distribution Installer Library
+
 Package: libdistinst-dev
 Source: distinst
 Version: 0.3.2~1795462566~26.04~19fa0d4+doors1
@@ -334,6 +367,23 @@ Size: 6118
 MD5sum: 78f6de4bd0b720f16ba90455f3e00133
 SHA1: 2cf181ebc6368b7ae889a9c725d7fc2e17bc7578
 SHA256: 1f96e0549230340099aa725430b0bc7058caf67d00ac6c048ea6d18c8488282f
+Section: admin
+Priority: optional
+Homepage: https://github.com/pop-os/distinst
+Description: Distribution Installer Development Files
+
+Package: libdistinst-dev
+Source: distinst
+Version: 0.3.2~1795462566~26.04~19fa0d4+doors2
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 40
+Depends: libdistinst (= 0.3.2~1795462566~26.04~19fa0d4+doors2)
+Filename: pool/pop-resolute/l/libdistinst-dev/libdistinst-dev_0.3.2~1795462566~26.04~19fa0d4+doors2_amd64.deb
+Size: 6126
+MD5sum: d00e6eda4860688e08576cb1187adab8
+SHA1: 2229ac7b60bd405ed31b55f0206e9982475dbb29
+SHA256: e4efa583ed6615f060573741ae38d43fa5cdf403fdac86f39d4a0ac903fce458
 Section: admin
 Priority: optional
 Homepage: https://github.com/pop-os/distinst
