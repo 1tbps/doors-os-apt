@@ -369,3 +369,23 @@ Description: identificação do Doors OS (nome e versão do sistema)
  do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
  lsb_release e ao login em modo texto.
 
+Package: doors-release
+Version: 26.10~dev15
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 112
+Depends: base-files, gpg
+Filename: pool/stonking/d/doors-release/doors-release_26.10~dev15_all.deb
+Size: 14180
+MD5sum: 504fb57da86c5361e8e7bed220c28687
+SHA1: b662edf99ed3d081205980958c1a3e7932be07c6
+SHA256: 1359469a4d3191c939c835597c5fe672cc2f679e5a6cf15b849fb0f8902dc4c7
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/doors-os-ubuntu
+Description: identificação do Doors OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Ubuntu pelos do
+ Doors OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
