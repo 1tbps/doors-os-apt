@@ -249,6 +249,25 @@ Description: tela de inicialização do Doors OS (Plymouth)
  liga; pede a senha do disco quando ele é criptografado. Aparece em
  Configurações do sistema > Tela de inicialização.
 
+Package: doors-plymouth
+Version: 2026.12.15
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 292
+Depends: plymouth, plymouth-label
+Filename: pool/comum/d/doors-plymouth/doors-plymouth_2026.12.15_all.deb
+Size: 168868
+MD5sum: 905a2b7e47f00f3f55fe5d2c22717656
+SHA1: 23afd28fa70a3727e9dd25a065d261699ec1dbfe
+SHA256: 0ae92c88d0567a5438a5c69c7a8ee1d1a5642277cacd1a49537972c279a70bd5
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tela de inicialização do Doors OS (Plymouth)
+ Fundo preto com a porta do Doors OS, o nome embaixo e um brilho passando pelas letras enquanto o sistema
+ liga; pede a senha do disco quando ele é criptografado. Aparece em
+ Configurações do sistema > Tela de inicialização.
+
 Package: distinst
 Version: 0.3.2~1795462566~26.04~19fa0d4+doors1
 Architecture: amd64
