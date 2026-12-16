@@ -376,6 +376,26 @@ Description: identificação do Doors OS (nome e versão do sistema)
  do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
  lsb_release e ao login em modo texto.
 
+Package: doors-release
+Version: 26.04~dev4
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 112
+Depends: base-files, gpg, pop-keyring
+Filename: pool/pop-resolute/d/doors-release/doors-release_26.04~dev4_all.deb
+Size: 14112
+MD5sum: 21821adc391a1fbaf626a7073826238e
+SHA1: 3e95911cf9b60f1d4c575f4ed9b2c48dba77ee10
+SHA256: 60413ba73cda8e112163090e4b6629eec9626d5c65d22b410d9b797e1b433293
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/doors-os-pop
+Description: identificação do Doors OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Ubuntu pelos do
+ Doors OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
 Package: libdistinst
 Source: distinst
 Version: 0.3.2~1795462566~26.04~19fa0d4+doors1
