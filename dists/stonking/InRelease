@@ -6,7 +6,7 @@ Label: Doors OS
 Suite: stonking
 Codename: stonking
 Version: 26.10
-Date: Thu, 17 Dec 2026 19:19:56 +0000
+Date: Thu, 17 Dec 2026 19:44:46 +0000
 Architectures: amd64 all
 Components: main
 Description: Doors OS base Ubuntu 26.10: pacotes próprios
@@ -20,8 +20,8 @@ SHA256:
  ffd6ad6dc2a72d3fea57a48c46609d16ff1f8e8e8578582c7fd480dc12ffa973               87 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQXcY8eE5A3LMbzv9nbjLHEshQDJAUCayQ13AAKCRDbjLHEshQD
-JJ+wAQDdwEJ1Ps/3mvu93NAVdSlDhb3N1c35VNB1KmoYbHt66gEA2HQHuoO3WWTr
-WQowFIaeXgxjmrsTVnta5gVSGIxnxw0=
-=pJNL
+iHUEARYKAB0WIQQXcY8eE5A3LMbzv9nbjLHEshQDJAUCayQ7rgAKCRDbjLHEshQD
+JHcNAP41amZlz5FoP/g3tOZNDvAUMDuvWmxXku+HvSvf5Kcc/gD6AxBrCCUBMq4T
+FQ2v3Xha3yHJ10kQBMsf457Zpt7epQc=
+=WeEH
 -----END PGP SIGNATURE-----
