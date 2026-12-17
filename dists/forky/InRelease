@@ -6,7 +6,7 @@ Label: Doors OS
 Suite: forky
 Codename: forky
 Version: 14
-Date: Wed, 16 Dec 2026 14:26:54 +0000
+Date: Thu, 17 Dec 2026 14:18:19 +0000
 Architectures: amd64 all
 Components: main
 Description: Doors OS base Debian testing (forky): pacotes próprios
@@ -20,8 +20,8 @@ SHA256:
  bc687521808fa86fcede36adf59a3dbea5b2c1c312bf49daf3ceb4589f8bc049               84 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQXcY8eE5A3LMbzv9nbjLHEshQDJAUCayKfrgAKCRDbjLHEshQD
-JMbGAP9np4GqD5BH9wdqy8LkSfcudVR83G8dSSMeo2//jqYyJAD+LtJP9Ht5vLfd
-svvQxlG2cZfzZEHU8Xiu/G+bwwjUSgg=
-=WJCr
+iHUEARYKAB0WIQQXcY8eE5A3LMbzv9nbjLHEshQDJAUCayPvKwAKCRDbjLHEshQD
+JGwTAP9v7wXIQkyst/kPcEni6iiUn/Uc05h05k5+QrbREEmnbAEAmyOzoIdt7a+7
+2fxFgQjsB/7HsWY9TNT0K4V1zZMc7wo=
+=I+5C
 -----END PGP SIGNATURE-----
