@@ -131,6 +131,29 @@ Description: etiqueta do computador no papel de parede (Doors OS)
  doors-info-maquina (usado também pelo conky em outros ambientes) e o
  "Patrimônio do computador" para gravar o número de patrimônio.
 
+Package: doors-etiqueta
+Version: 2026.12.17.1
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 172
+Depends: iproute2
+Recommends: kdialog | zenity, pkexec, network-manager
+Suggests: conky-std
+Filename: pool/comum/d/doors-etiqueta/doors-etiqueta_2026.12.17.1_all.deb
+Size: 10248
+MD5sum: 53874f59f609f6ed7ffc815b0d3d132d
+SHA1: 3372b862dc8ef3f01d360026f4ca0db878668389
+SHA256: a28d3ee61ad71f89fa56053b4fa39323810718c2799e60342bf02d2659a55ae3
+Section: admin
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: etiqueta do computador no papel de parede (Doors OS)
+ Mostra no canto da área de trabalho o nome do computador e o que estiver em
+ /etc/doors/info-maquina.conf (Patrimônio, IP, domínio, usuário, número de
+ série...), como o BGInfo do Windows. Traz o widget do KDE Plasma, o
+ doors-info-maquina (usado também pelo conky no COSMIC) e o
+ "Patrimônio do computador" para gravar o número de patrimônio.
+
 Package: doors-grub-tema
 Version: 2026.12.13
 Architecture: all
