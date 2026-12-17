@@ -17,6 +17,25 @@ Description: Doors OS: ferramentas para rede de empresa (Active Directory)
  scanner" (a impressora grava as digitalizações neste computador). O login pelo
  domínio e o servidor Samba ficam desligados até as ferramentas serem usadas.
 
+Package: doors-corporativo
+Version: 2026.12.17
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 100
+Depends: kdialog | zenity, pkexec, dbus-bin, network-manager, winbind, libnss-winbind, libpam-winbind, samba-common-bin, samba, bind9-host, krb5-user, acl, cifs-utils, smbclient, keyutils, systemd-timesyncd
+Recommends: network-manager-sstp, sstp-client
+Filename: pool/comum/d/doors-corporativo/doors-corporativo_2026.12.17_all.deb
+Size: 14104
+MD5sum: 77eb70b7d6fb472543d897c09908d951
+SHA1: 9b94d426648d2bfef1a1e8af1c41d1ae3c6ab388
+SHA256: 8db9170c46c4f7bad2b40c60cd1129222b26df029b892c07333337477d3fc303
+Section: admin
+Priority: optional
+Description: Doors OS: ferramentas para rede de empresa (Active Directory)
+ "Entrar no domínio" (winbind, com DNS ajustado sozinho na conexão) e "Pasta do
+ scanner" (a impressora grava as digitalizações neste computador). O login pelo
+ domínio e o servidor Samba ficam desligados até as ferramentas serem usadas.
+
 Package: doors-digitacao
 Version: 0.4.0~dev2
 Architecture: all
@@ -80,6 +99,28 @@ Size: 8764
 MD5sum: fb35f2476d10521000cd17dcc7aa20c3
 SHA1: 526db5d78d272880d0ee557c61bd58950d3d441e
 SHA256: f65d96dce942612d170075cc2a7b941322ad350f2dbf66a7b397d2d20a0ea3c9
+Section: admin
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: etiqueta do computador no papel de parede (Doors OS)
+ Mostra no canto da área de trabalho o nome do computador e o que estiver em
+ /etc/doors/info-maquina.conf (Patrimônio, IP, domínio, usuário, número de
+ série...), como o BGInfo do Windows. Traz o widget do KDE Plasma, o
+ doors-info-maquina (usado também pelo conky em outros ambientes) e o
+ "Patrimônio do computador" para gravar o número de patrimônio.
+
+Package: doors-etiqueta
+Version: 2026.12.17
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 148
+Depends: iproute2
+Recommends: kdialog | zenity, pkexec, network-manager
+Filename: pool/comum/d/doors-etiqueta/doors-etiqueta_2026.12.17_all.deb
+Size: 9688
+MD5sum: 3a58b487cefaa8ebaf9f0d05280eeb93
+SHA1: cc968d911e178acb4b3e08bed1fb9a99d257e0c5
+SHA256: d0a9f7df4ea71682a1e8f2754886f26afbf8c3eea3e0ec1acb9e5bf8360c9e02
 Section: admin
 Priority: optional
 Homepage: https://github.com/1tbps/doors-componentes
