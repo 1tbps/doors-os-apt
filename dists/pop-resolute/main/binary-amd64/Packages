@@ -332,6 +332,43 @@ Description: tela de inicialização do Doors OS (Plymouth)
  liga; pede a senha do disco quando ele é criptografado. Aparece em
  Configurações do sistema > Tela de inicialização.
 
+Package: cosmic-greeter
+Version: 1.12.0~1797273423~26.04~4a3a434+doors1
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 35702
+Pre-Depends: greetd
+Depends: adduser, cosmic-comp, cosmic-greeter-daemon, cosmic-randr, dbus, debconf (>= 0.5) | debconf-2.0, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.43), libdav1d7 (>= 0.1.0), libgcc-s1 (>= 4.2), libpam0g (>= 0.99.7.1), libxkbcommon0 (>= 0.5.0)
+Recommends: xinit
+Suggests: libpam-fprintd
+Provides: x-display-manager
+Filename: pool/pop-resolute/c/cosmic-greeter/cosmic-greeter_1.12.0~1797273423~26.04~4a3a434+doors1_amd64.deb
+Size: 13389962
+MD5sum: 19b8f8f15e4df95023d5bbcf9f095e0c
+SHA1: f218fddb9e8c5ade725f30bf43770a9dfeb96b2e
+SHA256: 252ccf544e36be88eeba7c8c0bfdd1a50b2a7d57771be154cc5f6a94be134772
+Section: admin
+Priority: optional
+Homepage: https://github.com/pop-os/cosmic-greeter
+Description: Cosmic Greeter
+
+Package: cosmic-greeter-daemon
+Source: cosmic-greeter
+Version: 1.12.0~1797273423~26.04~4a3a434+doors1
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 6529
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2)
+Filename: pool/pop-resolute/c/cosmic-greeter-daemon/cosmic-greeter-daemon_1.12.0~1797273423~26.04~4a3a434+doors1_amd64.deb
+Size: 1927718
+MD5sum: ed78d5c58c7015775b301955ae589d97
+SHA1: 71c3bf63d929fd015646fc5a42a1a80cddce6b26
+SHA256: 000620ff202a8ce3a519ba04182f8365b6de97abbb9a901631a5a20b6b1fdc3e
+Section: admin
+Priority: optional
+Homepage: https://github.com/pop-os/cosmic-greeter
+Description: Cosmic Greeter daemon
+
 Package: distinst
 Version: 0.3.2~1795462566~26.04~19fa0d4+doors1
 Architecture: amd64
