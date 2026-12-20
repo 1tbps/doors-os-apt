@@ -238,6 +238,28 @@ Description: aparência do Doors OS no KDE Plasma
  domínio, e teclado numérico ligado) e padrões do KWin (transparência,
  desfoque e contorno colorido nas janelas).
 
+Package: doors-kde-tema
+Version: 2026.12.20
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 3080
+Depends: plasma-desktop, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: doors-kwin-cantos, doors-kwin-botoes
+Filename: pool/comum/d/doors-kde-tema/doors-kde-tema_2026.12.20_all.deb
+Size: 2666032
+MD5sum: 43074dbc4bcb34ee027db40d9ef3766e
+SHA1: 3608c921c9f05cd53648e16bb8b19adeded4669f
+SHA256: 5e3bb248f0c0314eee66a1d66ada25aff52ea4a1ffa18e6c42ad59264907a545
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no KDE Plasma
+ Temas globais Doors Claro e Doors Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Doors (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas).
+
 Package: doors-oh-my-bash
 Version: 2026.12.11
 Architecture: all
