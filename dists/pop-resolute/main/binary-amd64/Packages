@@ -174,6 +174,27 @@ Description: tema do menu do GRUB do Doors OS
  Cada sistema do dual boot aparece com o seu ícone (Windows, outras
  distribuições). As distribuições do Doors apontam o GRUB_THEME para ele.
 
+Package: doors-grub-tema
+Version: 2026.12.20
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 964
+Depends: grub-common
+Filename: pool/comum/d/doors-grub-tema/doors-grub-tema_2026.12.20_all.deb
+Size: 568508
+MD5sum: d847795d016ae696adcf4808566d16ba
+SHA1: 7c8e493bc3b86e88f2135d470f410fabf6d1f7aa
+SHA256: 1e7981c4e68fa3fdd14e32ef4427874238197a810958d566c491489269a10738
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tema do menu do GRUB do Doors OS
+ O mesmo visual dos temas do Ventoy do Doors: fundo Túnel subterrâneo antigo
+ com uma sombra suave à esquerda, sem painel, seleção em branco translúcido, o
+ logo do Doors OS e os textos em português. Cada sistema do dual boot aparece
+ com o seu ícone na cor da marca (Windows, outras distribuições). Usado no menu
+ do pendrive e, com dual boot, no do sistema instalado.
+
 Package: doors-icones-extras
 Version: 2026.12.11
 Architecture: all
@@ -353,6 +374,27 @@ Description: tela de inicialização do Doors OS (Plymouth)
  Fundo preto com a porta do Doors OS, o nome embaixo e um brilho passando pelas letras enquanto o sistema
  liga; pede a senha do disco quando ele é criptografado. Aparece em
  Configurações do sistema > Tela de inicialização.
+
+Package: doors-plymouth
+Version: 2026.12.20
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 476
+Depends: plymouth, plymouth-label, plymouth-theme-spinner | plymouth-themes, fonts-noto-core
+Filename: pool/comum/d/doors-plymouth/doors-plymouth_2026.12.20_all.deb
+Size: 150620
+MD5sum: e9336f4699ef8f8a75699c86dfa5bb40
+SHA1: 4ddeff7b9646ba54ab97d6675b57b7888fb041ca
+SHA256: 1862ce7f1b539e8aaba377ea18070174e10e892e87cccaba20fc066adb444b92
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tela de inicialização do Doors OS (Plymouth)
+ Fundo preto com o logo do fabricante do computador no centro (o mesmo que a BIOS mostra, lido da
+ tabela BGRT do UEFI, sem a tela piscar) e o nome Doors OS embaixo, com um brilho passando pelas
+ letras. Sem logo do fabricante (máquina virtual, PC montado), aparece a porta do Doors no centro.
+ Mostra a barra de progresso da verificação do pendrive e pede a senha do disco quando ele é
+ criptografado. Aparece em Configurações do sistema > Tela de inicialização.
 
 Package: cosmic-greeter
 Version: 1.12.0~1797273423~26.04~4a3a434+doors1
