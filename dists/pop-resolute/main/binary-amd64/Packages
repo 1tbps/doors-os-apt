@@ -472,6 +472,26 @@ Homepage: https://github.com/pop-os/distinst
 Description: Distribution Installer CLI
 
 Package: doors-release
+Version: 26.04
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 112
+Depends: base-files, gpg, pop-keyring
+Filename: pool/pop-resolute/d/doors-release/doors-release_26.04_all.deb
+Size: 14432
+MD5sum: 52bd876daa3c5d823b28ecf43a2f93f3
+SHA1: b72c8eb387b6fa50e90a12728a49d6bfae10d626
+SHA256: e666bcd52d44762399ac42144ed367abb747d97ba3bc66c4baade4047b095e3c
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/doors-os-pop
+Description: identificação do Doors OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Ubuntu pelos do
+ Doors OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
+Package: doors-release
 Version: 26.04~dev1
 Architecture: all
 Maintainer: Doors OS Project <noreply@doors-os.invalid>
