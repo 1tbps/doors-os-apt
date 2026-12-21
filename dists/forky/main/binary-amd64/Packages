@@ -396,6 +396,27 @@ Description: tela de inicialização do Doors OS (Plymouth)
  Mostra a barra de progresso da verificação do pendrive e pede a senha do disco quando ele é
  criptografado. Aparece em Configurações do sistema > Tela de inicialização.
 
+Package: doors-plymouth
+Version: 2026.12.20.1
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 668
+Depends: plymouth, plymouth-label, plymouth-theme-spinner | plymouth-themes, fonts-noto-core
+Filename: pool/comum/d/doors-plymouth/doors-plymouth_2026.12.20.1_all.deb
+Size: 256592
+MD5sum: 823ef414797e97dacb24427255194588
+SHA1: 3c1d20859d00479a99c63a5855f20026ce9b3f37
+SHA256: fa7736abd279e3c9d541c280222f3c4241e9e33f2bc1a9b2e4f0197dae523469
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tela de inicialização do Doors OS (Plymouth)
+ Fundo preto com o logo do fabricante do computador no centro (o mesmo que a BIOS mostra, lido da
+ tabela BGRT do UEFI, sem a tela piscar) e o nome Doors OS embaixo, com um brilho passando pelas
+ letras e a porta do Doors ao lado. Sem logo do fabricante (máquina virtual, PC montado), aparece a porta do Doors no centro.
+ Mostra a barra de progresso da verificação do pendrive e pede a senha do disco quando ele é
+ criptografado. Aparece em Configurações do sistema > Tela de inicialização.
+
 Package: doors-kwin-botoes
 Version: 2026.12.11+kwin6.7.4
 Architecture: amd64
