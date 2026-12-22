@@ -437,6 +437,26 @@ Description: botões redondos estilo macOS nas janelas (Doors OS)
  esquema de cores do Doors.
  Compilado para o KWin 4:6.7.4-2+b1 (precisa ser recompilado a cada versão do Plasma).
 
+Package: doors-kwin-botoes
+Version: 2026.12.11+kwin6.7.4-3
+Architecture: amd64
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 956
+Depends: kwin-wayland (= 4:6.7.4-3)
+Filename: pool/forky/d/doors-kwin-botoes/doors-kwin-botoes_2026.12.11+kwin6.7.4-3_amd64.deb
+Size: 174168
+MD5sum: ad62e8b4f3c24be858547c36b5e37f67
+SHA1: 4a424917745a20594de704aeb535e6d338890493
+SHA256: 1443df725ce802d1dba5877c057184b9f03a08f6d0bb91ed6426567deabb7c04
+Section: kde
+Priority: optional
+Homepage: https://github.com/kupiqu/SierraBreezeEnhanced
+Description: botões redondos estilo macOS nas janelas (Doors OS)
+ Decoração de janelas "Sierra Breeze Enhanced" (de kupiqu e colaboradores),
+ baseada no Breeze: botões redondos de fechar, minimizar e maximizar, seguindo o
+ esquema de cores do Doors.
+ Compilado para o KWin 4:6.7.4-3 (precisa ser recompilado a cada versão do Plasma).
+
 Package: doors-kwin-cantos
 Version: 2026.12.11+kwin6.7.4
 Architecture: amd64
@@ -456,6 +476,26 @@ Description: cantos arredondados e contorno colorido nas janelas (Doors OS)
  colaboradores). Arredonda os cantos das janelas e desenha um contorno na cor de
  destaque na janela ativa.
  Compilado para o KWin 4:6.7.4-2+b1 (precisa ser recompilado a cada versão do Plasma).
+
+Package: doors-kwin-cantos
+Version: 2026.12.11+kwin6.7.4-3
+Architecture: amd64
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 688
+Depends: kwin-wayland (= 4:6.7.4-3)
+Filename: pool/forky/d/doors-kwin-cantos/doors-kwin-cantos_2026.12.11+kwin6.7.4-3_amd64.deb
+Size: 118120
+MD5sum: 7dbbb02b421549c4e065c821ea8a0988
+SHA1: b3a120cb05b6f993b7e386a0fdeebc2deca9eadc
+SHA256: 730a6e0b98fd30577ab1fa553b78e3a492bbf0395b8971c254084396bf3fd7c6
+Section: kde
+Priority: optional
+Homepage: https://github.com/matinlotfali/KDE-Rounded-Corners
+Description: cantos arredondados e contorno colorido nas janelas (Doors OS)
+ Efeito do KWin "Rounded Corners" (KDE-Rounded-Corners, de Matin Lotfaliei e
+ colaboradores). Arredonda os cantos das janelas e desenha um contorno na cor de
+ destaque na janela ativa.
+ Compilado para o KWin 4:6.7.4-3 (precisa ser recompilado a cada versão do Plasma).
 
 Package: doors-release
 Version: 14~dev1
