@@ -437,6 +437,26 @@ Description: botões redondos estilo macOS nas janelas (Doors OS)
  esquema de cores do Doors.
  Compilado para o KWin 4:6.7.5-0ubuntu1 (precisa ser recompilado a cada versão do Plasma).
 
+Package: doors-kwin-botoes
+Version: 2026.12.11+kwin6.7.5-0ubuntu1
+Architecture: amd64
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 940
+Depends: kwin-wayland (= 4:6.7.5-0ubuntu1)
+Filename: pool/stonking/d/doors-kwin-botoes/doors-kwin-botoes_2026.12.11+kwin6.7.5-0ubuntu1_amd64.deb
+Size: 171988
+MD5sum: 74019da1dc3c756f90a2e75040a58f52
+SHA1: 30d7b54a6b736171b4986766fbc910d27548af47
+SHA256: 4d922587d9e5623fb997d7a112b58c113052587477dc74031fdffc42e54a2e6c
+Section: kde
+Priority: optional
+Homepage: https://github.com/kupiqu/SierraBreezeEnhanced
+Description: botões redondos estilo macOS nas janelas (Doors OS)
+ Decoração de janelas "Sierra Breeze Enhanced" (de kupiqu e colaboradores),
+ baseada no Breeze: botões redondos de fechar, minimizar e maximizar, seguindo o
+ esquema de cores do Doors.
+ Compilado para o KWin 4:6.7.5-0ubuntu1 (precisa ser recompilado a cada versão do Plasma).
+
 Package: doors-kwin-cantos
 Version: 2026.12.11+kwin6.7.5
 Architecture: amd64
@@ -448,6 +468,26 @@ Size: 119472
 MD5sum: 5e8262bb24d821c2ffbf4bdf8e5e91e2
 SHA1: ad96e5a7cf0227b471b531f7afa594ce1e666cbe
 SHA256: 622374cd91a4eb09ee9b7485d7c5e262f3f1065d32eacbb1463cee1f9b8f131c
+Section: kde
+Priority: optional
+Homepage: https://github.com/matinlotfali/KDE-Rounded-Corners
+Description: cantos arredondados e contorno colorido nas janelas (Doors OS)
+ Efeito do KWin "Rounded Corners" (KDE-Rounded-Corners, de Matin Lotfaliei e
+ colaboradores). Arredonda os cantos das janelas e desenha um contorno na cor de
+ destaque na janela ativa.
+ Compilado para o KWin 4:6.7.5-0ubuntu1 (precisa ser recompilado a cada versão do Plasma).
+
+Package: doors-kwin-cantos
+Version: 2026.12.11+kwin6.7.5-0ubuntu1
+Architecture: amd64
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 704
+Depends: kwin-wayland (= 4:6.7.5-0ubuntu1)
+Filename: pool/stonking/d/doors-kwin-cantos/doors-kwin-cantos_2026.12.11+kwin6.7.5-0ubuntu1_amd64.deb
+Size: 118912
+MD5sum: 1fbe62c0ab68f4dfdfda1eedde95a8bf
+SHA1: e7638285feb3da522134c4edf29dd9ffff82666a
+SHA256: d9b12de83e4c15aee000e8326234a6e56d6dab38054ff1f9141efb2942dab3cc
 Section: kde
 Priority: optional
 Homepage: https://github.com/matinlotfali/KDE-Rounded-Corners
