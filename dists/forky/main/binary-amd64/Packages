@@ -1,3 +1,26 @@
+Package: doors-cinnamon-tema
+Version: 2026.12.23.1
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 120
+Depends: cinnamon, mint-themes, mint-y-icons, bibata-cursor-theme | mint-cursor-themes, python3, python3-pil, libglib2.0-bin, slick-greeter
+Recommends: doors-papeis-de-parede, numlockx
+Filename: pool/comum/d/doors-cinnamon-tema/doors-cinnamon-tema_2026.12.23.1_all.deb
+Size: 15468
+MD5sum: 9de1a3b94f508347db2cfb7bc3c3925e
+SHA1: 118bf7aae98ee602da73c280c3d25c7c937b7295
+SHA256: be74481dc37522111b0de07551b50b79a66f64fdf6553f57307680538f7055ef
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no Cinnamon (Linux Mint)
+ Temas Doors Escuro (padrão) e Doors Claro, feitos no próprio computador a
+ partir dos temas Mint-Y com as cores do Doors: acompanham as atualizações do
+ Mint. Traz também a porta do Doors no botão do menu, os papéis de parede do
+ Doors em Configurações > Fundos de tela, a tela de login do Doors (teclado
+ numérico ligado) e os padrões da área de trabalho (computador, pasta pessoal
+ e lixeira à vista).
+
 Package: doors-corporativo
 Version: 2026.12.11
 Architecture: all
@@ -304,6 +327,29 @@ Description: aparência do Doors OS no KDE Plasma
  desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
  tamanho em que estavam, inclusive depois do logoff.
 
+Package: doors-kde-tema
+Version: 2026.12.23.3
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 3124
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: doors-kwin-cantos, doors-kwin-botoes
+Filename: pool/comum/d/doors-kde-tema/doors-kde-tema_2026.12.23.3_all.deb
+Size: 2671280
+MD5sum: 132d5dd3f62a31a977955033d9b1eda7
+SHA1: a2e04e8864cf2a72934f826333be17d7dcaceb58
+SHA256: e367e87aae3a0536fe171e018197e67df930f59214f7aaa3616cf2cf34a81612
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no KDE Plasma
+ Temas globais Doors Claro e Doors Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Doors (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
 Package: doors-oh-my-bash
 Version: 2026.12.11
 Architecture: all
@@ -370,6 +416,24 @@ Size: 38382064
 MD5sum: b2f6f3aabdfa7581aec07c243dbae859
 SHA1: 8963991d5025346d21d32f38f4bd55b78dfad6f5
 SHA256: c629a3f0d078d783bbda47cd8bc95cbc3497bc124dd264886eb371a54f86ba64
+Section: graphics
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: papéis de parede do Doors OS
+ Os papéis de parede do Doors OS (Colina ensolarada, Aurora, Oceano...) para
+ o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
+ este pacote, e aparecem sozinhos em Configurações > Papel de parede.
+
+Package: doors-papeis-de-parede
+Version: 2026.12.23.1
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 37888
+Filename: pool/comum/d/doors-papeis-de-parede/doors-papeis-de-parede_2026.12.23.1_all.deb
+Size: 38382024
+MD5sum: 5429ee3c4b46f37f04be560390885aa8
+SHA1: 6c0e1ab23dc58f12f66f966e82d23d8b6f8540dc
+SHA256: 2c8904e4451e11f51df73c8fdb84c58dc80a7d4703807bf9eaf243faa4bb3174
 Section: graphics
 Priority: optional
 Homepage: https://github.com/1tbps/doors-componentes

@@ -3,15 +3,15 @@ Label: Doors OS
 Suite: forky
 Codename: forky
 Version: 14
-Date: Wed, 23 Dec 2026 17:24:28 +0000
+Date: Wed, 23 Dec 2026 18:01:05 +0000
 Architectures: amd64 all
 Components: main
 Description: Doors OS base Debian testing (forky): pacotes próprios
 MD5Sum:
- bf3f07fbf36ee4fb65c3f95fbd89458d            29632 main/binary-amd64/Packages
- e97c05d122cdb2c1c3a591865fe07e6a             7042 main/binary-amd64/Packages.gz
+ 7950013854e5d280b1e1cd72be556147            32729 main/binary-amd64/Packages
+ 1e90cec4fd8b39f2bd7e5690377fe534             7623 main/binary-amd64/Packages.gz
  dfe203d8ebe744a084dc7c7597889358               84 main/binary-amd64/Release
 SHA256:
- 7687ce5b44b53b5e642fe3ddf74291dc533c88a4f815c8d22830646851db12e1            29632 main/binary-amd64/Packages
- cf274495fcdbd30bf1df78ce3ebb02fe7ba526dca407febf7b1bfc12337b4af9             7042 main/binary-amd64/Packages.gz
+ 23168fcd16041e202e91ed1e0c4dad817c931345193dfbad67b7101007c20fbe            32729 main/binary-amd64/Packages
+ 4c9d947bcb786898ea02fc7ebd1edd8b8a5e91d99fd8eb70e27e3e2bbec2ec34             7623 main/binary-amd64/Packages.gz
  bc687521808fa86fcede36adf59a3dbea5b2c1c312bf49daf3ceb4589f8bc049               84 main/binary-amd64/Release
