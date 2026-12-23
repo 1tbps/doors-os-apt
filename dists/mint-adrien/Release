@@ -1,0 +1,17 @@
+Origin: Doors OS
+Label: Doors OS
+Suite: mint-adrien
+Codename: mint-adrien
+Version: 27
+Date: Wed, 23 Dec 2026 18:11:19 +0000
+Architectures: amd64 all
+Components: main
+Description: Doors OS base Linux Mint 27 (Cinnamon): pacotes próprios
+MD5Sum:
+ 5a3febe414fb9bd9496453457f769a06            25004 main/binary-amd64/Packages
+ 3a323c2b6dfab3edcbaa2b6d2927d311             6271 main/binary-amd64/Packages.gz
+ 46debee6ea76819112f63f3affad4fd5               90 main/binary-amd64/Release
+SHA256:
+ 6e15acb2682364587d7c95a90c575c206f1b04dd2ddbdc289164ea1e48d68dc1            25004 main/binary-amd64/Packages
+ 41abaa24e05e2af5cd55165b4360f7c326c78fc17df973424b272c6176939328             6271 main/binary-amd64/Packages.gz
+ cc3114586327ef56102d4bf361404b9e3fef72b34ed677fd3b37f17e7f941f39               90 main/binary-amd64/Release

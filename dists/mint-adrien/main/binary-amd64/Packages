@@ -1,0 +1,544 @@
+Package: doors-cinnamon-tema
+Version: 2026.12.23.1
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 120
+Depends: cinnamon, mint-themes, mint-y-icons, bibata-cursor-theme | mint-cursor-themes, python3, python3-pil, libglib2.0-bin, slick-greeter
+Recommends: doors-papeis-de-parede, numlockx
+Filename: pool/comum/d/doors-cinnamon-tema/doors-cinnamon-tema_2026.12.23.1_all.deb
+Size: 15468
+MD5sum: 9de1a3b94f508347db2cfb7bc3c3925e
+SHA1: 118bf7aae98ee602da73c280c3d25c7c937b7295
+SHA256: be74481dc37522111b0de07551b50b79a66f64fdf6553f57307680538f7055ef
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no Cinnamon (Linux Mint)
+ Temas Doors Escuro (padrão) e Doors Claro, feitos no próprio computador a
+ partir dos temas Mint-Y com as cores do Doors: acompanham as atualizações do
+ Mint. Traz também a porta do Doors no botão do menu, os papéis de parede do
+ Doors em Configurações > Fundos de tela, a tela de login do Doors (teclado
+ numérico ligado) e os padrões da área de trabalho (computador, pasta pessoal
+ e lixeira à vista).
+
+Package: doors-corporativo
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 96
+Depends: kdialog, pkexec, dbus-bin, network-manager, winbind, libnss-winbind, libpam-winbind, samba-common-bin, samba, bind9-host, krb5-user, acl, cifs-utils, smbclient, keyutils, systemd-timesyncd
+Recommends: network-manager-sstp, sstp-client
+Filename: pool/comum/d/doors-corporativo/doors-corporativo_2026.12.11_all.deb
+Size: 13352
+MD5sum: 6f2edb3b854135d4949c8227ffc64ff3
+SHA1: d37fa802957b1a8f4dff9ecce254d4a4ee5ac24d
+SHA256: 0875fd15d195b69fd42fab500c230002a1b72ce4ecf22bd2e0736bed58520f7e
+Section: admin
+Priority: optional
+Description: Doors OS: ferramentas para rede de empresa (Active Directory)
+ "Entrar no domínio" (winbind, com DNS ajustado sozinho na conexão) e "Pasta do
+ scanner" (a impressora grava as digitalizações neste computador). O login pelo
+ domínio e o servidor Samba ficam desligados até as ferramentas serem usadas.
+
+Package: doors-corporativo
+Version: 2026.12.17
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 100
+Depends: kdialog | zenity, pkexec, dbus-bin, network-manager, winbind, libnss-winbind, libpam-winbind, samba-common-bin, samba, bind9-host, krb5-user, acl, cifs-utils, smbclient, keyutils, systemd-timesyncd
+Recommends: network-manager-sstp, sstp-client
+Filename: pool/comum/d/doors-corporativo/doors-corporativo_2026.12.17_all.deb
+Size: 14104
+MD5sum: 77eb70b7d6fb472543d897c09908d951
+SHA1: 9b94d426648d2bfef1a1e8af1c41d1ae3c6ab388
+SHA256: 8db9170c46c4f7bad2b40c60cd1129222b26df029b892c07333337477d3fc303
+Section: admin
+Priority: optional
+Description: Doors OS: ferramentas para rede de empresa (Active Directory)
+ "Entrar no domínio" (winbind, com DNS ajustado sozinho na conexão) e "Pasta do
+ scanner" (a impressora grava as digitalizações neste computador). O login pelo
+ domínio e o servidor Samba ficam desligados até as ferramentas serem usadas.
+
+Package: doors-digitacao
+Version: 0.4.0~dev2
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 14972
+Depends: python3, python3-pyqt6, python3-pyqt6.qtmultimedia, fonts-noto-core, fonts-noto-mono
+Recommends: breeze-icon-theme, pipewire-bin | pulseaudio-utils | alsa-utils
+Filename: pool/comum/d/doors-digitacao/doors-digitacao_0.4.0~dev2_all.deb
+Size: 14573624
+MD5sum: e84e18f1f169442815298f92c1ae6b04
+SHA1: 2f2b2d957488d0fea7f19e8dc888ea61516f1c4b
+SHA256: 389959a7418b2282f4743ecce811d3ac77fc5831f51b6e893ce1b83988450f9f
+Section: education
+Priority: optional
+Description: Doors Digitação: curso de digitação em português
+ Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
+
+Package: doors-digitacao
+Version: 0.4.0~dev3
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 14984
+Depends: python3, python3-pyqt6, python3-pyqt6.qtmultimedia, fonts-noto-core, fonts-noto-mono
+Recommends: breeze-icon-theme, pipewire-bin | pulseaudio-utils | alsa-utils
+Filename: pool/comum/d/doors-digitacao/doors-digitacao_0.4.0~dev3_all.deb
+Size: 14575328
+MD5sum: 3b79f82ef83751a1d3a4c1e349163648
+SHA1: ae69d89201eb06f1fb205397e58ff49bef039519
+SHA256: 1a11260d6c5e67ab3674d2955b5cb642db298c3b19754a8b7f42a7b8cb10966b
+Section: education
+Priority: optional
+Description: Doors Digitação: curso de digitação em português
+ Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
+
+Package: doors-digitacao
+Version: 0.4.0~dev4
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 14988
+Depends: python3, python3-pyqt6, python3-pyqt6.qtmultimedia, fonts-noto-core, fonts-noto-mono
+Recommends: breeze-icon-theme, pipewire-bin | pulseaudio-utils | alsa-utils
+Filename: pool/comum/d/doors-digitacao/doors-digitacao_0.4.0~dev4_all.deb
+Size: 14575520
+MD5sum: dd54b50c320fe24f5e9c3c72f7913414
+SHA1: c3db412027b767c35a09e1b4571bc889588e622c
+SHA256: dbaa33530954cc2442a2f5f7df70e50f1562f8eb651f4918d91d2ef45c6949d8
+Section: education
+Priority: optional
+Description: Doors Digitação: curso de digitação em português
+ Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
+
+Package: doors-etiqueta
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 128
+Depends: iproute2
+Recommends: kdialog, pkexec, network-manager
+Filename: pool/comum/d/doors-etiqueta/doors-etiqueta_2026.12.11_all.deb
+Size: 8764
+MD5sum: fb35f2476d10521000cd17dcc7aa20c3
+SHA1: 526db5d78d272880d0ee557c61bd58950d3d441e
+SHA256: f65d96dce942612d170075cc2a7b941322ad350f2dbf66a7b397d2d20a0ea3c9
+Section: admin
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: etiqueta do computador no papel de parede (Doors OS)
+ Mostra no canto da área de trabalho o nome do computador e o que estiver em
+ /etc/doors/info-maquina.conf (Patrimônio, IP, domínio, usuário, número de
+ série...), como o BGInfo do Windows. Traz o widget do KDE Plasma, o
+ doors-info-maquina (usado também pelo conky em outros ambientes) e o
+ "Patrimônio do computador" para gravar o número de patrimônio.
+
+Package: doors-etiqueta
+Version: 2026.12.17
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 148
+Depends: iproute2
+Recommends: kdialog | zenity, pkexec, network-manager
+Filename: pool/comum/d/doors-etiqueta/doors-etiqueta_2026.12.17_all.deb
+Size: 9688
+MD5sum: 3a58b487cefaa8ebaf9f0d05280eeb93
+SHA1: cc968d911e178acb4b3e08bed1fb9a99d257e0c5
+SHA256: d0a9f7df4ea71682a1e8f2754886f26afbf8c3eea3e0ec1acb9e5bf8360c9e02
+Section: admin
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: etiqueta do computador no papel de parede (Doors OS)
+ Mostra no canto da área de trabalho o nome do computador e o que estiver em
+ /etc/doors/info-maquina.conf (Patrimônio, IP, domínio, usuário, número de
+ série...), como o BGInfo do Windows. Traz o widget do KDE Plasma, o
+ doors-info-maquina (usado também pelo conky em outros ambientes) e o
+ "Patrimônio do computador" para gravar o número de patrimônio.
+
+Package: doors-etiqueta
+Version: 2026.12.17.1
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 172
+Depends: iproute2
+Recommends: kdialog | zenity, pkexec, network-manager
+Suggests: conky-std
+Filename: pool/comum/d/doors-etiqueta/doors-etiqueta_2026.12.17.1_all.deb
+Size: 10248
+MD5sum: 53874f59f609f6ed7ffc815b0d3d132d
+SHA1: 3372b862dc8ef3f01d360026f4ca0db878668389
+SHA256: a28d3ee61ad71f89fa56053b4fa39323810718c2799e60342bf02d2659a55ae3
+Section: admin
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: etiqueta do computador no papel de parede (Doors OS)
+ Mostra no canto da área de trabalho o nome do computador e o que estiver em
+ /etc/doors/info-maquina.conf (Patrimônio, IP, domínio, usuário, número de
+ série...), como o BGInfo do Windows. Traz o widget do KDE Plasma, o
+ doors-info-maquina (usado também pelo conky no COSMIC) e o
+ "Patrimônio do computador" para gravar o número de patrimônio.
+
+Package: doors-grub-tema
+Version: 2026.12.13
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 816
+Depends: grub-common
+Filename: pool/comum/d/doors-grub-tema/doors-grub-tema_2026.12.13_all.deb
+Size: 476316
+MD5sum: 3d0199a1068c8603ac5976062781d6d5
+SHA1: d514aaf50c529bb0e9d7775e61292918f89bf3d5
+SHA256: 49439658d8b4361c4011fc6beb018bb8f8fe89a7b1d5faa76c897443ef2e8a9c
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tema do menu do GRUB do Doors OS
+ O menu de boot com o fundo Túnel subterrâneo antigo, o logo do Doors OS, as
+ entradas num painel escuro com a seleção em âmbar e os textos em português.
+ Cada sistema do dual boot aparece com o seu ícone (Windows, outras
+ distribuições). As distribuições do Doors apontam o GRUB_THEME para ele.
+
+Package: doors-grub-tema
+Version: 2026.12.20
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 964
+Depends: grub-common
+Filename: pool/comum/d/doors-grub-tema/doors-grub-tema_2026.12.20_all.deb
+Size: 568508
+MD5sum: d847795d016ae696adcf4808566d16ba
+SHA1: 7c8e493bc3b86e88f2135d470f410fabf6d1f7aa
+SHA256: 1e7981c4e68fa3fdd14e32ef4427874238197a810958d566c491489269a10738
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tema do menu do GRUB do Doors OS
+ O mesmo visual dos temas do Ventoy do Doors: fundo Túnel subterrâneo antigo
+ com uma sombra suave à esquerda, sem painel, seleção em branco translúcido, o
+ logo do Doors OS e os textos em português. Cada sistema do dual boot aparece
+ com o seu ícone na cor da marca (Windows, outras distribuições). Usado no menu
+ do pendrive e, com dual boot, no do sistema instalado.
+
+Package: doors-icones-extras
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 132640
+Depends: breeze-icon-theme
+Filename: pool/comum/d/doors-icones-extras/doors-icones-extras_2026.12.11_all.deb
+Size: 6256460
+MD5sum: e3414fef69ad94562a55af022e27bec6
+SHA1: daad927175e841ba9f129d4a4750fea2eab152ec
+SHA256: 0aa131eace0c78745f189fafb582d62c8c0250afdd01af9e9152ca9b6a98152c
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: temas de ícones extras do Doors OS (Kora e Colloid)
+ Temas de ícones feitos para o KDE que não estão nos repositórios das distribuições,
+ empacotados a partir do código original em versão fixa: Kora, Kora Grey e Colloid
+ (bikass/kora e vinceliuice/Colloid-icon-theme, GPL-3.0).
+ Aparecem em Configurações do sistema > Ícones.
+
+Package: doors-kde-tema
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 3076
+Depends: plasma-desktop, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: doors-kwin-cantos, doors-kwin-botoes
+Filename: pool/comum/d/doors-kde-tema/doors-kde-tema_2026.12.11_all.deb
+Size: 2664712
+MD5sum: 91522c03b8d52551094f38d772afe94c
+SHA1: f4d839c1ed67e408e589488d25085639e854e2b4
+SHA256: 1609b934be352a1a5e0adea932804d452fb8d764f780ed2dac730055017f1fc4
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no KDE Plasma
+ Temas globais Doors Claro e Doors Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Doors (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas).
+
+Package: doors-kde-tema
+Version: 2026.12.12
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 3080
+Depends: plasma-desktop, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: doors-kwin-cantos, doors-kwin-botoes
+Filename: pool/comum/d/doors-kde-tema/doors-kde-tema_2026.12.12_all.deb
+Size: 2665568
+MD5sum: 5017fb26cd172a500ea6531f260f35b5
+SHA1: 494dc1bf15f893ef1546b1b41095ba2f626a8cb9
+SHA256: 0e1ad88b37726622e7dd1228dbd658d90a104145f390585ee987480fbc521150
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no KDE Plasma
+ Temas globais Doors Claro e Doors Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Doors (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas).
+
+Package: doors-kde-tema
+Version: 2026.12.20
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 3080
+Depends: plasma-desktop, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: doors-kwin-cantos, doors-kwin-botoes
+Filename: pool/comum/d/doors-kde-tema/doors-kde-tema_2026.12.20_all.deb
+Size: 2666032
+MD5sum: 43074dbc4bcb34ee027db40d9ef3766e
+SHA1: 3608c921c9f05cd53648e16bb8b19adeded4669f
+SHA256: 5e3bb248f0c0314eee66a1d66ada25aff52ea4a1ffa18e6c42ad59264907a545
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no KDE Plasma
+ Temas globais Doors Claro e Doors Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Doors (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas).
+
+Package: doors-kde-tema
+Version: 2026.12.23.2
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 3124
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: doors-kwin-cantos, doors-kwin-botoes
+Filename: pool/comum/d/doors-kde-tema/doors-kde-tema_2026.12.23.2_all.deb
+Size: 2671272
+MD5sum: 11c1129e8ce11fa52336d1b022836bc7
+SHA1: 776959bdb437996bbae205d500206f50bd1a3b33
+SHA256: 997b1b3687d2433a788fc0152d338af7a99dc30f817f2aa243d8c486bc75a1b2
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no KDE Plasma
+ Temas globais Doors Claro e Doors Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Doors (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
+Package: doors-kde-tema
+Version: 2026.12.23.3
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 3124
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: doors-kwin-cantos, doors-kwin-botoes
+Filename: pool/comum/d/doors-kde-tema/doors-kde-tema_2026.12.23.3_all.deb
+Size: 2671280
+MD5sum: 132d5dd3f62a31a977955033d9b1eda7
+SHA1: a2e04e8864cf2a72934f826333be17d7dcaceb58
+SHA256: e367e87aae3a0536fe171e018197e67df930f59214f7aaa3616cf2cf34a81612
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no KDE Plasma
+ Temas globais Doors Claro e Doors Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Doors (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
+Package: doors-oh-my-bash
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 6896
+Depends: bash
+Recommends: git, bash-completion
+Filename: pool/comum/d/doors-oh-my-bash/doors-oh-my-bash_2026.12.11_all.deb
+Size: 4145292
+MD5sum: 75bb28a80a7f073f1bf1df1ef754a6e0
+SHA1: fe90cf0b16a6cb35f41b91001f028a9813524058
+SHA256: 7ae5c1632b0cc2ed9124745c7b7c66c67d82346cec991b2f88febf2818ff3e12
+Section: shells
+Priority: optional
+Homepage: https://github.com/ohmybash/oh-my-bash
+Description: Oh My Bash no terminal dos novos usuários (Doors OS)
+ Oh My Bash (licença MIT) instalado para todo o sistema em /usr/share/oh-my-bash,
+ numa versão fixa. O /etc/skel/.bashrc do Doors liga o Oh My Bash (tema "font"),
+ então todo usuário novo já entra com ele, inclusive os usuários do domínio.
+
+Package: doors-papeis-de-parede
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 17164
+Filename: pool/comum/d/doors-papeis-de-parede/doors-papeis-de-parede_2026.12.11_all.deb
+Size: 17235332
+MD5sum: f7a40a258bcf1082fb614199d7e331d4
+SHA1: e6824e7c65326149cc4147e834ce93721e8f34d7
+SHA256: 4e3db98ad2144129787172d010bb7cb430c56a92bfc2cbd673615e75089022c5
+Section: graphics
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: papéis de parede do Doors OS
+ Os papéis de parede do Doors OS (Colina ensolarada, Aurora, Oceano...) para
+ o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
+ este pacote, e aparecem sozinhos em Configurações > Papel de parede.
+
+Package: doors-papeis-de-parede
+Version: 2026.12.13
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 15768
+Filename: pool/comum/d/doors-papeis-de-parede/doors-papeis-de-parede_2026.12.13_all.deb
+Size: 15824272
+MD5sum: daf4644c789308e705465f364e9a9e8f
+SHA1: 822ebcfa621a4ef895848075649a0dcc99eb571b
+SHA256: a79863b7f29fcaa44b2e98158e66a4070fdaaa7ef0859074f4aadad7ee93a564
+Section: graphics
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: papéis de parede do Doors OS
+ Os papéis de parede do Doors OS (Colina ensolarada, Aurora, Oceano...) para
+ o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
+ este pacote, e aparecem sozinhos em Configurações > Papel de parede.
+
+Package: doors-papeis-de-parede
+Version: 2026.12.23
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 37888
+Filename: pool/comum/d/doors-papeis-de-parede/doors-papeis-de-parede_2026.12.23_all.deb
+Size: 38382064
+MD5sum: b2f6f3aabdfa7581aec07c243dbae859
+SHA1: 8963991d5025346d21d32f38f4bd55b78dfad6f5
+SHA256: c629a3f0d078d783bbda47cd8bc95cbc3497bc124dd264886eb371a54f86ba64
+Section: graphics
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: papéis de parede do Doors OS
+ Os papéis de parede do Doors OS (Colina ensolarada, Aurora, Oceano...) para
+ o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
+ este pacote, e aparecem sozinhos em Configurações > Papel de parede.
+
+Package: doors-papeis-de-parede
+Version: 2026.12.23.1
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 37888
+Filename: pool/comum/d/doors-papeis-de-parede/doors-papeis-de-parede_2026.12.23.1_all.deb
+Size: 38382024
+MD5sum: 5429ee3c4b46f37f04be560390885aa8
+SHA1: 6c0e1ab23dc58f12f66f966e82d23d8b6f8540dc
+SHA256: 2c8904e4451e11f51df73c8fdb84c58dc80a7d4703807bf9eaf243faa4bb3174
+Section: graphics
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: papéis de parede do Doors OS
+ Os papéis de parede do Doors OS (Colina ensolarada, Aurora, Oceano...) para
+ o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
+ este pacote, e aparecem sozinhos em Configurações > Papel de parede.
+
+Package: doors-plymouth
+Version: 2026.12.11
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 2416
+Depends: plymouth, plymouth-label
+Filename: pool/comum/d/doors-plymouth/doors-plymouth_2026.12.11_all.deb
+Size: 2436004
+MD5sum: a377ba5f2998759ea40f8577baa143da
+SHA1: 4882859f99ec8eb0a17c136fed3f2f03bcfc9ce2
+SHA256: bcd3a4944d03d84e6f586dab8dfed858d79dd00646f7bb45c4653cd659dbf9fb
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tela de inicialização do Doors OS (Plymouth)
+ A porta encantada com o logo do Doors OS e pontos animados enquanto o sistema
+ liga; pede a senha do disco quando ele é criptografado. Aparece em
+ Configurações do sistema > Tela de inicialização.
+
+Package: doors-plymouth
+Version: 2026.12.15
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 292
+Depends: plymouth, plymouth-label
+Filename: pool/comum/d/doors-plymouth/doors-plymouth_2026.12.15_all.deb
+Size: 168868
+MD5sum: 905a2b7e47f00f3f55fe5d2c22717656
+SHA1: 23afd28fa70a3727e9dd25a065d261699ec1dbfe
+SHA256: 0ae92c88d0567a5438a5c69c7a8ee1d1a5642277cacd1a49537972c279a70bd5
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tela de inicialização do Doors OS (Plymouth)
+ Fundo preto com a porta do Doors OS, o nome embaixo e um brilho passando pelas letras enquanto o sistema
+ liga; pede a senha do disco quando ele é criptografado. Aparece em
+ Configurações do sistema > Tela de inicialização.
+
+Package: doors-plymouth
+Version: 2026.12.20
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 476
+Depends: plymouth, plymouth-label, plymouth-theme-spinner | plymouth-themes, fonts-noto-core
+Filename: pool/comum/d/doors-plymouth/doors-plymouth_2026.12.20_all.deb
+Size: 150620
+MD5sum: e9336f4699ef8f8a75699c86dfa5bb40
+SHA1: 4ddeff7b9646ba54ab97d6675b57b7888fb041ca
+SHA256: 1862ce7f1b539e8aaba377ea18070174e10e892e87cccaba20fc066adb444b92
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tela de inicialização do Doors OS (Plymouth)
+ Fundo preto com o logo do fabricante do computador no centro (o mesmo que a BIOS mostra, lido da
+ tabela BGRT do UEFI, sem a tela piscar) e o nome Doors OS embaixo, com um brilho passando pelas
+ letras. Sem logo do fabricante (máquina virtual, PC montado), aparece a porta do Doors no centro.
+ Mostra a barra de progresso da verificação do pendrive e pede a senha do disco quando ele é
+ criptografado. Aparece em Configurações do sistema > Tela de inicialização.
+
+Package: doors-plymouth
+Version: 2026.12.20.1
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 668
+Depends: plymouth, plymouth-label, plymouth-theme-spinner | plymouth-themes, fonts-noto-core
+Filename: pool/comum/d/doors-plymouth/doors-plymouth_2026.12.20.1_all.deb
+Size: 256592
+MD5sum: 823ef414797e97dacb24427255194588
+SHA1: 3c1d20859d00479a99c63a5855f20026ce9b3f37
+SHA256: fa7736abd279e3c9d541c280222f3c4241e9e33f2bc1a9b2e4f0197dae523469
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: tela de inicialização do Doors OS (Plymouth)
+ Fundo preto com o logo do fabricante do computador no centro (o mesmo que a BIOS mostra, lido da
+ tabela BGRT do UEFI, sem a tela piscar) e o nome Doors OS embaixo, com um brilho passando pelas
+ letras e a porta do Doors ao lado. Sem logo do fabricante (máquina virtual, PC montado), aparece a porta do Doors no centro.
+ Mostra a barra de progresso da verificação do pendrive e pede a senha do disco quando ele é
+ criptografado. Aparece em Configurações do sistema > Tela de inicialização.
+
+Package: doors-release
+Version: 27~dev1
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 112
+Depends: base-files, gpg
+Filename: pool/mint-adrien/d/doors-release/doors-release_27~dev1_all.deb
+Size: 14696
+MD5sum: cdfa7866c909833b51ee70019452879b
+SHA1: 47871a37003b411810454fda7ce622e644a9a830
+SHA256: 66aca362db30b5ff845fb95d348db1560b50eabf10bbd7bdbeb31a0d8d34a60c
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/doors-os-mint
+Description: identificação do Doors OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Linux Mint pelos do
+ Doors OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Mint não devolvem o nome "Linux Mint" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
