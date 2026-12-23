@@ -3,7 +3,7 @@ Label: Doors OS
 Suite: forky
 Codename: forky
 Version: 14
-Date: Wed, 23 Dec 2026 20:53:19 +0000
+Date: Wed, 23 Dec 2026 20:56:09 +0000
 Architectures: amd64 all
 Components: main
 Description: Doors OS base Debian testing (forky): pacotes próprios

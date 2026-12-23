@@ -1189,6 +1189,24 @@ Homepage: https://github.com/pop-os/installer
 Description: Distribution installer
  Installs distros with ease, all installs are treated as OEM.
 
+Package: pop-installer
+Version: 0.0.1~1797848386~26.04~c6f0cc7+doors6
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 6273
+Depends: gparted, distinst-v2, pop-theme, libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgee-0.8-2 (>= 0.20.0), libglib2.0-0t64 (>= 2.80.0), libgnomekbd8 (>= 3.6.0), libgranite6 (>= 6.0.0), libgtk-3-0t64 (>= 3.21.6), libpangocairo-1.0-0 (>= 1.14.0), libpwquality1 (>= 1.1.0)
+Recommends: pop-installer-session
+Filename: pool/pop-resolute/p/pop-installer/pop-installer_0.0.1~1797848386~26.04~c6f0cc7+doors6_amd64.deb
+Size: 5292216
+MD5sum: 31775eaf404aace2af8e28ca1b94e7cf
+SHA1: aa4de82732f5467d6ef44cab1df2608fe395e998
+SHA256: 12f4854e0374b6a67592c8c0638e6ee955f2927d08b9f19080e145ac37c70d8f
+Section: utils
+Priority: extra
+Homepage: https://github.com/pop-os/installer
+Description: Distribution installer
+ Installs distros with ease, all installs are treated as OEM.
+
 Package: pop-installer-dracut
 Source: pop-installer
 Version: 0.0.1~1793228157~26.04~b53ebed+doors1
@@ -1297,6 +1315,24 @@ Homepage: https://github.com/pop-os/installer
 Description: Autostart pop-installer in dracut
  Autostart pop-installer when running in a live system with dracut
 
+Package: pop-installer-dracut
+Source: pop-installer
+Version: 0.0.1~1797848386~26.04~c6f0cc7+doors6
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 17
+Pre-Depends: cosmic-greeter, dracut
+Filename: pool/pop-resolute/p/pop-installer-dracut/pop-installer-dracut_0.0.1~1797848386~26.04~c6f0cc7+doors6_amd64.deb
+Size: 3250
+MD5sum: 8a0b445942096f273f6e93123d9929cc
+SHA1: 28ddeed07b584d72ee9b85589613e9165051d0f4
+SHA256: 955192d62a31bf520f2bb95923a6233242b5a9e8b5276d925dd7c7285f98da5c
+Section: utils
+Priority: extra
+Homepage: https://github.com/pop-os/installer
+Description: Autostart pop-installer in dracut
+ Autostart pop-installer when running in a live system with dracut
+
 Package: pop-installer-session
 Source: pop-installer
 Version: 0.0.1~1793228157~26.04~b53ebed+doors1
@@ -1399,6 +1435,24 @@ Size: 2842
 MD5sum: 3cbcafc4d0926065218eba461b391c92
 SHA1: ee3ef4fa0f0b9208e4fdda3cfea313722e5aa0cf
 SHA256: 78c669e256fae9a824f9273b9e332e2bc1e7401a9a43bc436f06a0558a2e3b10
+Section: utils
+Priority: extra
+Homepage: https://github.com/pop-os/installer
+Description: Dedicated installer session
+ Launches pop-installer in a dedicated session.
+
+Package: pop-installer-session
+Source: pop-installer
+Version: 0.0.1~1797848386~26.04~c6f0cc7+doors6
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 19
+Depends: pop-installer
+Filename: pool/pop-resolute/p/pop-installer-session/pop-installer-session_0.0.1~1797848386~26.04~c6f0cc7+doors6_amd64.deb
+Size: 2844
+MD5sum: 3b36e59198acadd1fada8309b240b519
+SHA1: 7f8a5e97e38e1e6467db4c954edf31b5c59db915
+SHA256: 828bbbe80555b12404f5cc52d78a0939136dd1726dc8becba7afd9ef13fed83b
 Section: utils
 Priority: extra
 Homepage: https://github.com/pop-os/installer
