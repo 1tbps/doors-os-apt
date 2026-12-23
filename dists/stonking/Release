@@ -3,7 +3,7 @@ Label: Doors OS
 Suite: stonking
 Codename: stonking
 Version: 26.10
-Date: Wed, 23 Dec 2026 20:44:04 +0000
+Date: Wed, 23 Dec 2026 20:53:25 +0000
 Architectures: amd64 all
 Components: main
 Description: Doors OS base Ubuntu 26.10: pacotes próprios
