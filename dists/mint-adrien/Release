@@ -3,7 +3,7 @@ Label: Doors OS
 Suite: mint-adrien
 Codename: mint-adrien
 Version: 27
-Date: Wed, 23 Dec 2026 20:56:11 +0000
+Date: Wed, 23 Dec 2026 23:27:19 +0000
 Architectures: amd64 all
 Components: main
 Description: Doors OS base Linux Mint 27 (Cinnamon): pacotes próprios
