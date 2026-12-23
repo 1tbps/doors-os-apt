@@ -281,6 +281,29 @@ Description: aparência do Doors OS no KDE Plasma
  domínio, e teclado numérico ligado) e padrões do KWin (transparência,
  desfoque e contorno colorido nas janelas).
 
+Package: doors-kde-tema
+Version: 2026.12.23.2
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 3124
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: doors-kwin-cantos, doors-kwin-botoes
+Filename: pool/comum/d/doors-kde-tema/doors-kde-tema_2026.12.23.2_all.deb
+Size: 2671272
+MD5sum: 11c1129e8ce11fa52336d1b022836bc7
+SHA1: 776959bdb437996bbae205d500206f50bd1a3b33
+SHA256: 997b1b3687d2433a788fc0152d338af7a99dc30f817f2aa243d8c486bc75a1b2
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no KDE Plasma
+ Temas globais Doors Claro e Doors Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Doors (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
 Package: doors-oh-my-bash
 Version: 2026.12.11
 Architecture: all
@@ -329,6 +352,24 @@ Size: 15824272
 MD5sum: daf4644c789308e705465f364e9a9e8f
 SHA1: 822ebcfa621a4ef895848075649a0dcc99eb571b
 SHA256: a79863b7f29fcaa44b2e98158e66a4070fdaaa7ef0859074f4aadad7ee93a564
+Section: graphics
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: papéis de parede do Doors OS
+ Os papéis de parede do Doors OS (Colina ensolarada, Aurora, Oceano...) para
+ o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
+ este pacote, e aparecem sozinhos em Configurações > Papel de parede.
+
+Package: doors-papeis-de-parede
+Version: 2026.12.23
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 37888
+Filename: pool/comum/d/doors-papeis-de-parede/doors-papeis-de-parede_2026.12.23_all.deb
+Size: 38382064
+MD5sum: b2f6f3aabdfa7581aec07c243dbae859
+SHA1: 8963991d5025346d21d32f38f4bd55b78dfad6f5
+SHA256: c629a3f0d078d783bbda47cd8bc95cbc3497bc124dd264886eb371a54f86ba64
 Section: graphics
 Priority: optional
 Homepage: https://github.com/1tbps/doors-componentes
