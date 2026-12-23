@@ -542,6 +542,26 @@ Priority: optional
 Homepage: https://github.com/pop-os/cosmic-greeter
 Description: Cosmic Greeter
 
+Package: cosmic-greeter
+Version: 1.12.0~1797951859~26.04~55719f9+doors1
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 35702
+Pre-Depends: greetd
+Depends: adduser, cosmic-comp, cosmic-greeter-daemon, cosmic-randr, dbus, debconf (>= 0.5) | debconf-2.0, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.43), libdav1d7 (>= 0.1.0), libgcc-s1 (>= 4.2), libpam0g (>= 0.99.7.1), libxkbcommon0 (>= 0.5.0)
+Recommends: xinit
+Suggests: libpam-fprintd
+Provides: x-display-manager
+Filename: pool/pop-resolute/c/cosmic-greeter/cosmic-greeter_1.12.0~1797951859~26.04~55719f9+doors1_amd64.deb
+Size: 13389562
+MD5sum: ac6754e96089d608a7282d93d98235f9
+SHA1: e635f2421347638444abb185aae83d48a1af908c
+SHA256: d0377ae2709b0efbc050595ede050659584afc0545b578b88edf3e25882f0b47
+Section: admin
+Priority: optional
+Homepage: https://github.com/pop-os/cosmic-greeter
+Description: Cosmic Greeter
+
 Package: cosmic-greeter-daemon
 Source: cosmic-greeter
 Version: 1.12.0~1797273423~26.04~4a3a434+doors1
@@ -554,6 +574,23 @@ Size: 1927718
 MD5sum: ed78d5c58c7015775b301955ae589d97
 SHA1: 71c3bf63d929fd015646fc5a42a1a80cddce6b26
 SHA256: 000620ff202a8ce3a519ba04182f8365b6de97abbb9a901631a5a20b6b1fdc3e
+Section: admin
+Priority: optional
+Homepage: https://github.com/pop-os/cosmic-greeter
+Description: Cosmic Greeter daemon
+
+Package: cosmic-greeter-daemon
+Source: cosmic-greeter
+Version: 1.12.0~1797951859~26.04~55719f9+doors1
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 6529
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2)
+Filename: pool/pop-resolute/c/cosmic-greeter-daemon/cosmic-greeter-daemon_1.12.0~1797951859~26.04~55719f9+doors1_amd64.deb
+Size: 1927646
+MD5sum: c0fda1e58084392739048571d46e33b4
+SHA1: d6c47c46e81b2875d5ab50c1cdd9fde530ee3d80
+SHA256: ee036db84d84055ba38ffe6a773894667199b96484746c90cbf0c3237227c79f
 Section: admin
 Priority: optional
 Homepage: https://github.com/pop-os/cosmic-greeter
