@@ -21,6 +21,29 @@ Description: aparência do Doors OS no Cinnamon (Linux Mint)
  numérico ligado) e os padrões da área de trabalho (computador, pasta pessoal
  e lixeira à vista).
 
+Package: doors-cinnamon-tema
+Version: 2026.12.23.2
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 120
+Depends: cinnamon, mint-themes, mint-y-icons, bibata-cursor-theme | mint-cursor-themes, python3, python3-pil, libglib2.0-bin, slick-greeter
+Recommends: doors-papeis-de-parede, numlockx
+Filename: pool/comum/d/doors-cinnamon-tema/doors-cinnamon-tema_2026.12.23.2_all.deb
+Size: 15528
+MD5sum: c66d9dea06b68fb20c4c124397a45b0b
+SHA1: 65274c75fac643ee6bec05aa3ccc7121f485fc45
+SHA256: 6290395634c906e08996022aa023022f27aae4be179206307fa6e6b4819719d1
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no Cinnamon (Linux Mint)
+ Temas Doors Escuro (padrão) e Doors Claro, feitos no próprio computador a
+ partir dos temas Mint-Y com as cores do Doors: acompanham as atualizações do
+ Mint. Traz também a porta do Doors no botão do menu, os papéis de parede do
+ Doors em Configurações > Fundos de tela, a tela de login do Doors (teclado
+ numérico ligado) e os padrões da área de trabalho (computador, pasta pessoal
+ e lixeira à vista).
+
 Package: doors-corporativo
 Version: 2026.12.11
 Architecture: all
@@ -175,6 +198,29 @@ Description: etiqueta do computador no papel de parede (Doors OS)
  /etc/doors/info-maquina.conf (Patrimônio, IP, domínio, usuário, número de
  série...), como o BGInfo do Windows. Traz o widget do KDE Plasma, o
  doors-info-maquina (usado também pelo conky no COSMIC) e o
+ "Patrimônio do computador" para gravar o número de patrimônio.
+
+Package: doors-etiqueta
+Version: 2026.12.23
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 172
+Depends: iproute2
+Recommends: kdialog | zenity, pkexec, network-manager
+Suggests: conky-std
+Filename: pool/comum/d/doors-etiqueta/doors-etiqueta_2026.12.23_all.deb
+Size: 10308
+MD5sum: 4e28d87700790fa5b3abcf400a07e510
+SHA1: ddc9bcce6be30ecb38bb2e5d0bc804094d5749fd
+SHA256: cb5234911bc66f334ad47342217419490c2e0fa7b677f7692d451fee9a865d66
+Section: admin
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: etiqueta do computador no papel de parede (Doors OS)
+ Mostra no canto da área de trabalho o nome do computador e o que estiver em
+ /etc/doors/info-maquina.conf (Patrimônio, IP, domínio, usuário, número de
+ série...), como o BGInfo do Windows. Traz o widget do KDE Plasma, o
+ doors-info-maquina (usado também pelo conky no COSMIC e no Cinnamon) e o
  "Patrimônio do computador" para gravar o número de patrimônio.
 
 Package: doors-grub-tema
@@ -521,6 +567,25 @@ Description: tela de inicialização do Doors OS (Plymouth)
  letras e a porta do Doors ao lado. Sem logo do fabricante (máquina virtual, PC montado), aparece a porta do Doors no centro.
  Mostra a barra de progresso da verificação do pendrive e pede a senha do disco quando ele é
  criptografado. Aparece em Configurações do sistema > Tela de inicialização.
+
+Package: doors-teclado
+Version: 2026.12.23
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 20
+Depends: xkb-data, sed
+Filename: pool/comum/d/doors-teclado/doors-teclado_2026.12.23_all.deb
+Size: 2140
+MD5sum: c06f527f0868e3b360ebe3e2d45bfc8e
+SHA1: 3a8af9536ece558a796981dc11371c938e72be8b
+SHA256: bda1a2c7c7d4be54552b6ed08f96ade9354dc5a3c93b54f13d78ab062bb658d6
+Section: utils
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: ª e º no teclado EUA internacional (Doors OS)
+ No layout "Inglês (EUA, intern., teclas mortas)", como no Mac, Alt da direita + 9
+ dá ª e Alt da direita + 0 dá º. No lugar ficavam as aspas simples curvas (‘ e ’).
+ O ajuste é refeito sozinho quando o pacote xkb-data é atualizado.
 
 Package: doors-release
 Version: 27~dev1

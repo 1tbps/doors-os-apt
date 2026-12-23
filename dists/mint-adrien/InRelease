@@ -6,22 +6,22 @@ Label: Doors OS
 Suite: mint-adrien
 Codename: mint-adrien
 Version: 27
-Date: Wed, 23 Dec 2026 18:23:00 +0000
+Date: Wed, 23 Dec 2026 20:44:01 +0000
 Architectures: amd64 all
 Components: main
 Description: Doors OS base Linux Mint 27 (Cinnamon): pacotes próprios
 MD5Sum:
- 5a3febe414fb9bd9496453457f769a06            25004 main/binary-amd64/Packages
- 3a323c2b6dfab3edcbaa2b6d2927d311             6271 main/binary-amd64/Packages.gz
+ 95c2a78d3e5e24712c9c78d93e351b73            27948 main/binary-amd64/Packages
+ 15b198d4ec57421a7dd20d591c489986             6813 main/binary-amd64/Packages.gz
  46debee6ea76819112f63f3affad4fd5               90 main/binary-amd64/Release
 SHA256:
- 6e15acb2682364587d7c95a90c575c206f1b04dd2ddbdc289164ea1e48d68dc1            25004 main/binary-amd64/Packages
- 41abaa24e05e2af5cd55165b4360f7c326c78fc17df973424b272c6176939328             6271 main/binary-amd64/Packages.gz
+ a4e95826ea484e77d31b36a6fc5c94b0634a4a099b1f4309e4b1482325e3e1ab            27948 main/binary-amd64/Packages
+ 90e9de2777ae62a95e296b1c5ac2b347bd6e46b4cbfcf2d4a39df09cea85bd63             6813 main/binary-amd64/Packages.gz
  cc3114586327ef56102d4bf361404b9e3fef72b34ed677fd3b37f17e7f941f39               90 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQXcY8eE5A3LMbzv9nbjLHEshQDJAUCaywRhAAKCRDbjLHEshQD
-JHahAP0VLy9IaSY4wKXV+p3BbwT6BJCWtC0jjTYQrZ1bFzOEtgEAlm5LQbu46X1I
-q/zQkmpkdUpJ2/unwFP0BVk6Nt2IIgM=
-=DiP/
+iHUEARYKAB0WIQQXcY8eE5A3LMbzv9nbjLHEshQDJAUCaywykQAKCRDbjLHEshQD
+JGFXAQDe9qwug6FG6Ns7voZ45z77ZsGVf5JkRW/nxNhIkVoUzQD+JDTaW8ZFCWxK
+RVHy3Zl340Ch8Hatnpqqs1ISlKDMTwY=
+=q+JQ
 -----END PGP SIGNATURE-----
