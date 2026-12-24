@@ -6,22 +6,22 @@ Label: Doors OS
 Suite: stonking
 Codename: stonking
 Version: 26.10
-Date: Wed, 23 Dec 2026 23:27:24 +0000
+Date: Thu, 24 Dec 2026 15:43:09 +0000
 Architectures: amd64 all
 Components: main
 Description: Doors OS base Ubuntu 26.10: pacotes próprios
 MD5Sum:
- 4c5195ccdf82ca3a6929b46455a64828            36659 main/binary-amd64/Packages
- 982dad44c4024f2ff9fbdae84bd8f4ef             8255 main/binary-amd64/Packages.gz
+ 35c5e410d632a71bf5b99ad5e2c5a733            38738 main/binary-amd64/Packages
+ 379efaa5ed6ea80d8f452496c3e4a69b             8480 main/binary-amd64/Packages.gz
  5528fa736b352bd80ce78ec79841587e               87 main/binary-amd64/Release
 SHA256:
- fc82b1168993855a81a3199ea1adba02c742daf0ffedd0c183b78c9a256a3760            36659 main/binary-amd64/Packages
- 0dd8a3336f8a34f7bf64d02bdc18bbaff0403d204aca3fd59277ed602eda8b14             8255 main/binary-amd64/Packages.gz
+ 37c6cb0d275854861dbfcb63ab30b073eab5730d03a4968696d73eaeab0012e9            38738 main/binary-amd64/Packages
+ 3d89db128d93889c182c6c3a6078004dfdde466afdbf2b4e8265bacfce6c00b1             8480 main/binary-amd64/Packages.gz
  ffd6ad6dc2a72d3fea57a48c46609d16ff1f8e8e8578582c7fd480dc12ffa973               87 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQXcY8eE5A3LMbzv9nbjLHEshQDJAUCayxY3AAKCRDbjLHEshQD
-JAUPAQDMCUAUNzU4M/u0YEHMTUqYX+qbr5o8XG0HowZs0lO3FAD9GNaLQhG0MnYZ
-fgE5bVcrXpbilupT85rvfQeUsl6l1Q0=
-=yxwW
+iHUEARYKAB0WIQQXcY8eE5A3LMbzv9nbjLHEshQDJAUCay09jQAKCRDbjLHEshQD
+JE8sAQD3pSwO7Os6O7wewcb0neyfiNlZTiNlPFCrJPCUQsRd6AD5Adr5vw7vmEO7
+LAi3zY3yIAIlzcNXOnBILdceGaWe/Ak=
+=rWHo
 -----END PGP SIGNATURE-----

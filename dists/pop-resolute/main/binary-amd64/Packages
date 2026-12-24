@@ -396,6 +396,29 @@ Description: aparência do Doors OS no KDE Plasma
  desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
  tamanho em que estavam, inclusive depois do logoff.
 
+Package: doors-kde-tema
+Version: 2026.12.24
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 3124
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: doors-kwin-cantos, doors-kwin-botoes
+Filename: pool/comum/d/doors-kde-tema/doors-kde-tema_2026.12.24_all.deb
+Size: 2671216
+MD5sum: 01a797a4a758340a5516f06a75e0bba5
+SHA1: e7a065af0b7246dc71d5726de1be362294f85fc7
+SHA256: e9ad2fcdded184fdd6cc0a4b5dd4ced0f7ab197b79b2a4a6678fd16791722e5c
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no KDE Plasma
+ Temas globais Doors Claro e Doors Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Doors (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
 Package: doors-oh-my-bash
 Version: 2026.12.11
 Architecture: all

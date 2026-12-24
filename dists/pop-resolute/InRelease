@@ -6,22 +6,22 @@ Label: Doors OS
 Suite: pop-resolute
 Codename: pop-resolute
 Version: 26.04
-Date: Wed, 23 Dec 2026 23:27:22 +0000
+Date: Thu, 24 Dec 2026 15:43:08 +0000
 Architectures: amd64 all
 Components: main
 Description: Doors OS base Pop!_OS 26.04 (COSMIC): pacotes próprios
 MD5Sum:
- 1ebc29fecea57ccd13ce9cd1467cc667            67974 main/binary-amd64/Packages
- 3bab2f3220ddf6cd341c0c25cddb359c            13220 main/binary-amd64/Packages.gz
+ 42a424a571dccfca8c7bb0a74acf6e53            69136 main/binary-amd64/Packages
+ e68abc6c25405b23a38ce5e3b3801a47            13336 main/binary-amd64/Packages.gz
  61652e3e8fc7ba7fa866d6e53230b57e               91 main/binary-amd64/Release
 SHA256:
- 944861c9cd3da747b4be42ad47e6c325d1565132af2c5911472ac90467380bcf            67974 main/binary-amd64/Packages
- bc8c8f67c6c7f391873764ec4f980f2701d9404ec7cfb47c412dccf57aebc544            13220 main/binary-amd64/Packages.gz
+ 9881d014ce89e6f7667bbaa47e47120ea0774589131d18dbd62cd233c7a2b48a            69136 main/binary-amd64/Packages
+ 0298c3fef019cab015219596099a3074d1d04a7d65c874d44ab85889364fc2fd            13336 main/binary-amd64/Packages.gz
  fed8f31e9593ecb0d44f338b90564103334b5a1d05a62cedc970d6b304b6aa00               91 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQXcY8eE5A3LMbzv9nbjLHEshQDJAUCayxY2gAKCRDbjLHEshQD
-JCdjAP95pZQXR8TVymgBLODBmC3a6TdaMGChZaKKH0dtfWgDKwEA574aC8zHto0v
-h/3DHF82FHGYrg+fdzE6PZ19ZRiZZQs=
-=luOy
+iHUEARYKAB0WIQQXcY8eE5A3LMbzv9nbjLHEshQDJAUCay09jAAKCRDbjLHEshQD
+JFE3AQDt0FLMMuyHlRqhxBeNAlO/pIjR/zhouRrFP0azSQIvFAEAkXBXNc0iKq16
+/UQsCBRaUnKOx2LsZwelM2phx+1BNQY=
+=h3T8
 -----END PGP SIGNATURE-----

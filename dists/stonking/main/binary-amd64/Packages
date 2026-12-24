@@ -396,6 +396,29 @@ Description: aparência do Doors OS no KDE Plasma
  desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
  tamanho em que estavam, inclusive depois do logoff.
 
+Package: doors-kde-tema
+Version: 2026.12.24
+Architecture: all
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 3124
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: doors-kwin-cantos, doors-kwin-botoes
+Filename: pool/comum/d/doors-kde-tema/doors-kde-tema_2026.12.24_all.deb
+Size: 2671216
+MD5sum: 01a797a4a758340a5516f06a75e0bba5
+SHA1: e7a065af0b7246dc71d5726de1be362294f85fc7
+SHA256: e9ad2fcdded184fdd6cc0a4b5dd4ced0f7ab197b79b2a4a6678fd16791722e5c
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/doors-componentes
+Description: aparência do Doors OS no KDE Plasma
+ Temas globais Doors Claro e Doors Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Doors (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
 Package: doors-oh-my-bash
 Version: 2026.12.11
 Architecture: all
@@ -618,6 +641,26 @@ Size: 171988
 MD5sum: 74019da1dc3c756f90a2e75040a58f52
 SHA1: 30d7b54a6b736171b4986766fbc910d27548af47
 SHA256: 4d922587d9e5623fb997d7a112b58c113052587477dc74031fdffc42e54a2e6c
+Section: kde
+Priority: optional
+Homepage: https://github.com/kupiqu/SierraBreezeEnhanced
+Description: botões redondos estilo macOS nas janelas (Doors OS)
+ Decoração de janelas "Sierra Breeze Enhanced" (de kupiqu e colaboradores),
+ baseada no Breeze: botões redondos de fechar, minimizar e maximizar, seguindo o
+ esquema de cores do Doors.
+ Compilado para o KWin 4:6.7.5-0ubuntu1 (precisa ser recompilado a cada versão do Plasma).
+
+Package: doors-kwin-botoes
+Version: 2026.12.24+kwin6.7.5-0ubuntu1
+Architecture: amd64
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 940
+Depends: kwin-wayland (= 4:6.7.5-0ubuntu1)
+Filename: pool/stonking/d/doors-kwin-botoes/doors-kwin-botoes_2026.12.24+kwin6.7.5-0ubuntu1_amd64.deb
+Size: 171360
+MD5sum: f1b1e747fe0e0ae375e06a8eee9ab459
+SHA1: 2d495d9d3281886192b9e601e1862a8bc4f79ab7
+SHA256: 650f398350c0fdfdc990c4934b433c49d888d4699f36abedaf05259b6a31fe66
 Section: kde
 Priority: optional
 Homepage: https://github.com/kupiqu/SierraBreezeEnhanced
