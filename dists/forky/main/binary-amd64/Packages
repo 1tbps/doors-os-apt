@@ -650,6 +650,26 @@ Description: botões redondos estilo macOS nas janelas (Doors OS)
  esquema de cores do Doors.
  Compilado para o KWin 4:6.7.4-3 (precisa ser recompilado a cada versão do Plasma).
 
+Package: doors-kwin-botoes
+Version: 2026.12.24+kwin6.7.4-3
+Architecture: amd64
+Maintainer: Doors OS Project <noreply@doors-os.invalid>
+Installed-Size: 956
+Depends: kwin-wayland (= 4:6.7.4-3)
+Filename: pool/forky/d/doors-kwin-botoes/doors-kwin-botoes_2026.12.24+kwin6.7.4-3_amd64.deb
+Size: 174456
+MD5sum: 3ab3e9303f3d054ab4737e3784db6033
+SHA1: 5d0f165aa47c444c1f32969ef37948acc732a0ce
+SHA256: 19e502f7e6bdf948969e89bd2dcbc3f8848a73a2a4e720d67eedd31fa1cf0cb7
+Section: kde
+Priority: optional
+Homepage: https://github.com/kupiqu/SierraBreezeEnhanced
+Description: botões redondos estilo macOS nas janelas (Doors OS)
+ Decoração de janelas "Sierra Breeze Enhanced" (de kupiqu e colaboradores),
+ baseada no Breeze: botões redondos de fechar, minimizar e maximizar, seguindo o
+ esquema de cores do Doors.
+ Compilado para o KWin 4:6.7.4-3 (precisa ser recompilado a cada versão do Plasma).
+
 Package: doors-kwin-cantos
 Version: 2026.12.11+kwin6.7.4
 Architecture: amd64

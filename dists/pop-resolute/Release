@@ -3,7 +3,7 @@ Label: Doors OS
 Suite: pop-resolute
 Codename: pop-resolute
 Version: 26.04
-Date: Thu, 24 Dec 2026 15:43:08 +0000
+Date: Thu, 24 Dec 2026 15:43:48 +0000
 Architectures: amd64 all
 Components: main
 Description: Doors OS base Pop!_OS 26.04 (COSMIC): pacotes próprios
